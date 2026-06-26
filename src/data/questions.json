@@ -1,0 +1,4314 @@
+[
+  {
+    "id": "q-ab-001",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "人工知能（AI）の研究が初めて盛んになった「第1次AIブーム」の時期として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1950年代〜1960年代"
+      },
+      {
+        "id": "b",
+        "text": "1980年代〜1990年代初頭"
+      },
+      {
+        "id": "c",
+        "text": "2000年代〜2010年代"
+      },
+      {
+        "id": "d",
+        "text": "1970年代〜1980年代初頭"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "第1次AIブームは1950年代〜1960年代で、チューリングテストの提唱（1950年）やダートマス会議（1956年）でAIという用語が生まれた。探索・推論が中心的な研究テーマだった。",
+    "syllabus_ref": "第1章 人工知能とは/AIの歴史",
+    "basis_summary": "第1次ブームは1950〜60年代、探索・推論が主題",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-002",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "第2次AIブームにおいて中心的な役割を果たし、専門家の知識をルールベースで表現することで特定分野の問題解決を行うシステムを何と呼ぶか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ニューラルネットワーク"
+      },
+      {
+        "id": "b",
+        "text": "エキスパートシステム"
+      },
+      {
+        "id": "c",
+        "text": "遺伝的アルゴリズム"
+      },
+      {
+        "id": "d",
+        "text": "強化学習エージェント"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "エキスパートシステムは第2次AIブーム（1980年代）の中核技術で、専門家の知識をIF-THENルールで記述し、推論エンジンが回答を導く。MYCINやDENDRALが代表例。",
+    "syllabus_ref": "第1章 人工知能とは/エキスパートシステム",
+    "basis_summary": "エキスパートシステムは知識ベース＋推論エンジンで構成",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-003",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "アラン・チューリングが1950年の論文で提唱した、機械が人間と区別がつかない会話を行えるかどうかで知性を判定するテストの名称はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "フレーム問題テスト"
+      },
+      {
+        "id": "b",
+        "text": "チューリングテスト"
+      },
+      {
+        "id": "c",
+        "text": "中国語の部屋テスト"
+      },
+      {
+        "id": "d",
+        "text": "ゲーデル不完全性テスト"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "チューリングテストはアラン・チューリングが1950年の論文「Computing Machinery and Intelligence」で提唱。人間の評価者がテキスト対話だけで相手が人間か機械か判断できなければ、機械は知性を持つとみなす。",
+    "syllabus_ref": "第1章 人工知能とは/チューリングテスト",
+    "basis_summary": "1950年チューリング提唱、対話で知性を判定する基準",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-004",
+    "category": "ai-basics",
+    "format": "truefalse",
+    "text": "フレーム問題とは、AIが現実世界で行動する際に、ある行動によって変化しない事柄を効率的に表現・推論することの困難さを指す問題である。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "フレーム問題はジョン・マッカーシーらが提起した概念で、行動によって変化する事柄だけでなく「変化しない事柄」を無限に列挙しなければならない困難を指す。現実世界のAI適用における根本的な課題の一つ。",
+    "syllabus_ref": "第1章 人工知能とは/フレーム問題",
+    "basis_summary": "行動で変化しない事柄の効率的な表現が困難",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-005",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "深さ優先探索（DFS）と幅優先探索（BFS）を比較した説明として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "DFSは最短経路を保証し、BFSは保証しない"
+      },
+      {
+        "id": "b",
+        "text": "BFSはスタックを使い、DFSはキューを使う"
+      },
+      {
+        "id": "c",
+        "text": "BFSはコストが均一な場合に最短経路を保証し、DFSは保証しない"
+      },
+      {
+        "id": "d",
+        "text": "DFSは分岐係数が大きいほど有利で、BFSは有利でない"
+      }
+    ],
+    "correct_choice_id": "c",
+    "explanation": "BFS（幅優先探索）はキューを使い、エッジコストが均一な場合に最短経路を保証する。DFS（深さ優先探索）はスタックを使い、深く探索するが最短経路の保証はない。DFSはメモリ効率が高い場面で有利。",
+    "syllabus_ref": "第2章 探索アルゴリズム/DFS・BFS",
+    "basis_summary": "BFSは最短経路保証、DFSはメモリ効率が高い",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-006",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "A*アルゴリズムにおいて使用される評価関数 f(n) の正しい定義はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "f(n) = g(n) × h(n)（スタートからのコストとゴールまでの推定コストの積）"
+      },
+      {
+        "id": "b",
+        "text": "f(n) = g(n) + h(n)（スタートからのコストとゴールまでの許容的ヒューリスティック推定の和）"
+      },
+      {
+        "id": "c",
+        "text": "f(n) = h(n) - g(n)（ヒューリスティック推定からスタートコストを引いた差）"
+      },
+      {
+        "id": "d",
+        "text": "f(n) = max(g(n), h(n))（スタートコストとヒューリスティック推定の大きい方）"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "A*アルゴリズムの評価関数はf(n)=g(n)+h(n)。g(n)はスタートからノードnまでの実コスト、h(n)はnからゴールまでの許容的ヒューリスティック推定コスト。h(n)が過大評価しない限り最適解が保証される。",
+    "syllabus_ref": "第2章 探索アルゴリズム/A*アルゴリズム",
+    "basis_summary": "f(n)=g(n)+h(n)、許容的ヒューリスティックで最適解保証",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-007",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "知識表現の手法の一つである「セマンティックネットワーク（意味ネットワーク）」の説明として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "概念をノード、概念間の関係をリンク（エッジ）で表現するグラフ構造の知識表現手法"
+      },
+      {
+        "id": "b",
+        "text": "IF-THENルールの集合で知識を表現し、前向き・後向き推論を行う手法"
+      },
+      {
+        "id": "c",
+        "text": "オブジェクトの属性値をスロットとして格納するフレーム構造の知識表現手法"
+      },
+      {
+        "id": "d",
+        "text": "確率分布を用いてノード間の依存関係を表現するグラフィカルモデル"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "セマンティックネットワークはノードが概念・エンティティを、エッジが「is-a」「has-a」などの意味関係を表すグラフ構造。人間の連想記憶をモデル化した知識表現手法で、1960年代にコリンズらが提唱した。",
+    "syllabus_ref": "第3章 知識表現/意味ネットワーク",
+    "basis_summary": "ノード（概念）とエッジ（関係）によるグラフ型知識表現",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-008",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "「フレーム（Frame）」を用いた知識表現に関する説明として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "フレームはマービン・ミンスキーが提唱し、オブジェクトやシチュエーションをスロットと値の集合で表現する"
+      },
+      {
+        "id": "b",
+        "text": "フレームはジョン・マッカーシーが提唱し、命題論理を拡張した一階述語論理に基づく知識表現手法である"
+      },
+      {
+        "id": "c",
+        "text": "フレームはクロードシャノンが提唱し、情報量を確率で定量化するための枠組みである"
+      },
+      {
+        "id": "d",
+        "text": "フレームはアラン・チューリングが提唱し、計算可能性を議論するための形式的枠組みである"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "フレームはマービン・ミンスキーが1975年に提唱した知識表現手法。ある概念やシナリオをスロット（属性）とその値で構造化して表現する。例えば「椅子」フレームには「脚の数」「素材」などのスロットがある。",
+    "syllabus_ref": "第3章 知識表現/フレーム",
+    "basis_summary": "ミンスキー提唱、スロット＋値でオブジェクトを構造化表現",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-009",
+    "category": "ai-basics",
+    "format": "truefalse",
+    "text": "「弱いAI（Weak AI）」とは、特定のタスクに限定されず、人間のように汎用的な知的作業を行える人工知能を指す。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "false",
+    "explanation": "弱いAIは特定タスクに特化したAIを指す（チェス・画像認識など）。人間のように汎用的な知的作業を行えるのは「強いAI（Strong AI）」または「汎用人工知能（AGI）」と呼ばれる。設問の説明は強いAIの定義。",
+    "syllabus_ref": "第1章 人工知能とは/弱いAI・強いAI・汎用AI",
+    "basis_summary": "弱いAIは特定タスク限定、汎用は強いAI（AGI）",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-010",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "「シンボルグラウンディング問題」を最もよく表している説明はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "AIが記号を操作できても、その記号が現実世界の意味や概念と結びついていないという問題"
+      },
+      {
+        "id": "b",
+        "text": "AI学習に使うシンボリックデータの品質が低いと精度が落ちるという問題"
+      },
+      {
+        "id": "c",
+        "text": "コンピューターが浮動小数点数を扱う際に発生する数値誤差の問題"
+      },
+      {
+        "id": "d",
+        "text": "探索アルゴリズムで探索空間が指数的に増大する組み合わせ爆発の問題"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "シンボルグラウンディング問題はスティーブン・ハーナードが提唱。AIが「リンゴ」という記号を処理できても、実際の赤くて甘い果物という意味・感覚と結びついていないという問題。記号主義AIの根本的な限界の一つ。",
+    "syllabus_ref": "第1章 人工知能とは/シンボルグラウンディング問題",
+    "basis_summary": "記号と現実の意味的接地の欠如という記号主義の限界",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-011",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "オントロジー（Ontology）を知識表現に用いる主な目的として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ニューラルネットワークの重みを効率的に最適化するための数学的枠組みを提供する"
+      },
+      {
+        "id": "b",
+        "text": "特定領域の概念・用語・関係を形式的に定義し、知識の共有と再利用を可能にする"
+      },
+      {
+        "id": "c",
+        "text": "大規模データセットを高速にソートするためのデータ構造を定義する"
+      },
+      {
+        "id": "d",
+        "text": "確率的グラフィカルモデルにおいて条件付き独立性を表現する"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "オントロジーは特定ドメインの概念体系（エンティティ・属性・関係・制約）を形式言語で定義したもの。異なるシステム間での知識の共有・再利用・相互運用を実現する。セマンティックWebやOWLが代表例。",
+    "syllabus_ref": "第3章 知識表現/オントロジー",
+    "basis_summary": "概念体系を形式定義し知識の共有・再利用を実現",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-012",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "第3次AIブームの主要な技術的要因として最も適切な組み合わせはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "エキスパートシステムの進化・記号処理の高速化・知識ベースの大規模化"
+      },
+      {
+        "id": "b",
+        "text": "ディープラーニングの台頭・大規模データ（ビッグデータ）・GPUによる計算能力の向上"
+      },
+      {
+        "id": "c",
+        "text": "量子コンピューターの実用化・ブロックチェーン技術・5G通信の普及"
+      },
+      {
+        "id": "d",
+        "text": "遺伝的アルゴリズムの改良・ファジィ理論の発展・自然言語処理の標準化"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "第3次AIブーム（2010年代〜）はディープラーニングの台頭が核心。2012年のImageNetコンペでのAlexNetの勝利が象徴的。大規模データ（ビッグデータ）の蓄積とGPUによる計算能力向上が三位一体でブームを牽引した。",
+    "syllabus_ref": "第1章 人工知能とは/AIの歴史・第3次ブーム",
+    "basis_summary": "ディープラーニング＋ビッグデータ＋GPU計算能力が三位一体",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-013",
+    "category": "ai-basics",
+    "format": "truefalse",
+    "text": "A*アルゴリズムで使用するヒューリスティック関数h(n)が「許容的（admissible）」であるとは、実際のコストを常に過大評価しないことを意味する。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "許容的ヒューリスティック（admissible heuristic）はh(n)≤h*(n)（h*は真のコスト）を常に満たすこと。過大評価しないことでA*は最適解を保証できる。例えば直線距離は実際の経路より短いため許容的。",
+    "syllabus_ref": "第2章 探索アルゴリズム/A*アルゴリズム・許容性",
+    "basis_summary": "許容的ヒューリスティックは真のコストを超えない条件",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-014",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "機械学習の大分類として「教師あり学習」「教師なし学習」「強化学習」があるが、このうち「強化学習」の特徴として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ラベル付きデータを用いて入力と出力の対応関係を学習する"
+      },
+      {
+        "id": "b",
+        "text": "ラベルなしデータからデータの構造やクラスタを自動的に発見する"
+      },
+      {
+        "id": "c",
+        "text": "エージェントが環境との相互作用を通じて報酬を最大化するよう行動方策を学習する"
+      },
+      {
+        "id": "d",
+        "text": "少量のラベルありデータと大量のラベルなしデータを組み合わせて学習する"
+      }
+    ],
+    "correct_choice_id": "c",
+    "explanation": "強化学習はエージェントが環境内で行動し、得られた報酬（正・負）を基に累積報酬を最大化する方策を試行錯誤で学習するパラダイム。正解ラベルは与えられず、報酬信号のみを手がかりとする点が教師あり・なし学習と異なる。",
+    "syllabus_ref": "第4章 機械学習の概要/強化学習",
+    "basis_summary": "環境との相互作用と報酬信号で方策を最適化",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-015",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "ジョン・サールが提唱した「中国語の部屋」思考実験が主に主張することはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "人間の脳は中国語のような複雑な言語を処理できないという神経科学的限界"
+      },
+      {
+        "id": "b",
+        "text": "構文的な記号操作（シンタックス）だけでは意味理解（セマンティクス）が生じないことを示す強いAI批判"
+      },
+      {
+        "id": "c",
+        "text": "翻訳AIは人間の翻訳者と同等以上の正確さを持つという主張"
+      },
+      {
+        "id": "d",
+        "text": "チューリングテストに合格したシステムは必ず強いAIであるという主張"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "中国語の部屋はジョン・サールが1980年に提唱した思考実験。ルールブック通りに記号を操作する人が実は中国語を理解していないように、シンタックス（記号処理）だけではセマンティクス（意味理解）は生まれないとして強いAIを批判する。",
+    "syllabus_ref": "第1章 人工知能とは/強いAI・弱いAI",
+    "basis_summary": "記号操作だけでは意味理解は生まれないという強いAI批判",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-016",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "エキスパートシステムの「知識獲得のボトルネック」とはどのような問題か。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "推論エンジンの計算速度が遅く、リアルタイム処理ができないという性能問題"
+      },
+      {
+        "id": "b",
+        "text": "専門家の暗黙知をルールとして形式化・体系化することが困難で多大なコストがかかるという問題"
+      },
+      {
+        "id": "c",
+        "text": "知識ベースに格納できるルール数に物理的な上限があるという容量制限の問題"
+      },
+      {
+        "id": "d",
+        "text": "異なるエキスパートシステム間で知識を共有するための標準規格がないという相互運用問題"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "エキスパートシステムの知識獲得ボトルネックは、専門家が持つ暗黙知・直感・経験則を知識エンジニアがIF-THENルールとして形式化する作業が極めて困難かつ高コストであること。これが第2次AIブーム衰退の一因となった。",
+    "syllabus_ref": "第1章 人工知能とは/エキスパートシステムの限界",
+    "basis_summary": "暗黙知のルール化が困難でコストが高い知識工学の壁",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-017",
+    "category": "ai-basics",
+    "format": "truefalse",
+    "text": "幅優先探索（BFS）はキューを用いてノードを管理し、探索木の同じ深さのノードをすべて展開してから次の深さに進む。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "BFSはFIFO（先入れ先出し）のキューを使用し、スタートノードから近い順（同一深さ優先）にノードを展開していく。この性質によりコスト均一な場合に最短経路を保証できる。深さ優先探索（DFS）はスタックを使用する。",
+    "syllabus_ref": "第2章 探索アルゴリズム/幅優先探索",
+    "basis_summary": "BFSはキュー（FIFO）で同一深さを全展開してから次へ",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-018",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "汎用人工知能（AGI: Artificial General Intelligence）の定義として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "特定の一つのタスクで人間の専門家を超える性能を発揮するAI"
+      },
+      {
+        "id": "b",
+        "text": "人間が知的と見なす任意のタスクを人間と同等以上に実行できる仮説上のAI"
+      },
+      {
+        "id": "c",
+        "text": "自然言語処理・画像認識・音声認識の3分野すべてをこなせるマルチモーダルAI"
+      },
+      {
+        "id": "d",
+        "text": "100億以上のパラメータを持つ大規模言語モデル（LLM）の総称"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "AGI（汎用人工知能）とは人間が知的と判断するあらゆるタスクを人間と同等以上にこなせる仮説上のAI。現時点では実現されていない。特定タスクに特化した現在のAIは「特化型AI（Narrow AI）」と呼ばれ、AGIとは区別される。",
+    "syllabus_ref": "第1章 人工知能とは/弱いAI・強いAI・汎用AI",
+    "basis_summary": "AGIは任意の知的タスクを人間同等以上に実行できる仮説AI",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-019",
+    "category": "ai-basics",
+    "format": "single",
+    "text": "機械学習において「過学習（overfitting）」が発生している状態の説明として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "訓練データに対しても検証データに対しても誤差が大きい状態"
+      },
+      {
+        "id": "b",
+        "text": "訓練データに対する誤差は小さいが、未知の検証・テストデータに対する誤差が大きい状態"
+      },
+      {
+        "id": "c",
+        "text": "訓練データに対する誤差は大きいが、検証データに対する誤差が小さい状態"
+      },
+      {
+        "id": "d",
+        "text": "訓練データと検証データの両方で誤差が小さく安定している状態"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "過学習（過適合）とはモデルが訓練データのノイズや特殊パターンまで記憶してしまい、未知データへの汎化性能が低下する現象。訓練誤差は小さいが検証誤差が大きいギャップが特徴。ドロップアウト・正則化・データ拡張などで対策する。",
+    "syllabus_ref": "第4章 機械学習の概要/過学習と汎化",
+    "basis_summary": "訓練誤差は小さく検証誤差が大きい汎化性能低下の現象",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ab-020",
+    "category": "ai-basics",
+    "format": "truefalse",
+    "text": "1956年のダートマス会議は「人工知能（Artificial Intelligence）」という用語が初めて公式に使われた場とされており、ジョン・マッカーシーらが主催した。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "1956年夏、ダートマス大学でジョン・マッカーシー・マービン・ミンスキー・クロード・シャノンらが主催したワークショップがダートマス会議。AIという用語を正式に定義・採用した歴史的な会議で、AI研究の出発点とされている。",
+    "syllabus_ref": "第1章 人工知能とは/AIの歴史・ダートマス会議",
+    "basis_summary": "1956年マッカーシーら主催、AI用語が公式に誕生した会議",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-001",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "教師あり学習において、モデルが訓練データに過度に適合し、未知のデータに対する汎化性能が低下する現象を何というか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "過学習（オーバーフィッティング）"
+      },
+      {
+        "id": "b",
+        "text": "未学習（アンダーフィッティング）"
+      },
+      {
+        "id": "c",
+        "text": "正則化"
+      },
+      {
+        "id": "d",
+        "text": "バイアス-バリアンストレードオフ"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "過学習（オーバーフィッティング）とは、モデルが訓練データのノイズや細部まで学習しすぎた結果、訓練データには高精度だが未知データへの予測精度が下がる現象。正則化はその対策手法。",
+    "syllabus_ref": "機械学習の基礎 > 過学習と汎化",
+    "basis_summary": "訓練データへの過適合により汎化性能が低下する現象",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-002",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "L1正則化（Lasso）とL2正則化（Ridge）の特徴を比較したとき、L1正則化に特有の性質はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "全ての特徴量の重みを均等に小さくする"
+      },
+      {
+        "id": "b",
+        "text": "一部の特徴量の重みをちょうど0にするスパースな解を生成する"
+      },
+      {
+        "id": "c",
+        "text": "重みの二乗和をペナルティとして加える"
+      },
+      {
+        "id": "d",
+        "text": "学習率を自動的に調整する"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "L1正則化は重みの絶対値の和をペナルティに加えるため、不要な特徴量の重みを厳密に0にするスパース解を生成する。これにより特徴選択の効果が得られる。L2正則化は重みを0に近づけるが0にはしない。",
+    "syllabus_ref": "機械学習の基礎 > 正則化（L1/L2）",
+    "basis_summary": "L1正則化は重みをスパースにし特徴選択効果をもたらす",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-003",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "k分割交差検証（k-fold cross-validation）の主な目的として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "モデルの学習を高速化するためにデータを分割する"
+      },
+      {
+        "id": "b",
+        "text": "利用可能なデータ全体を効率的に使ってモデルの汎化性能を推定する"
+      },
+      {
+        "id": "c",
+        "text": "訓練データ量を増やすためにデータを複製する"
+      },
+      {
+        "id": "d",
+        "text": "テストデータにラベルを自動的に付与する"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "k分割交差検証はデータをk個に分け、1つをバリデーション用・残りを訓練用として使う操作をk回繰り返す。これにより限られたデータで汎化性能を偏りなく推定でき、ホールドアウト法よりも信頼性が高い。",
+    "syllabus_ref": "機械学習の基礎 > 交差検証",
+    "basis_summary": "全データを活用してモデルの汎化性能を推定する手法",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-004",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "2値分類モデルの評価において、実際に正例であるサンプルのうちモデルが正例と予測した割合を表す指標はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "適合率（Precision）"
+      },
+      {
+        "id": "b",
+        "text": "再現率（Recall）"
+      },
+      {
+        "id": "c",
+        "text": "特異度（Specificity）"
+      },
+      {
+        "id": "d",
+        "text": "F値（F1-score）"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "再現率（Recall）= TP / (TP + FN)。実際の正例のうち正しく正例と予測できた割合。陽性を見逃さないことが重要な場面（疾病検診など）で重視される。適合率は予測正例のうち実際に正例の割合。",
+    "syllabus_ref": "機械学習の基礎 > 評価指標",
+    "basis_summary": "実正例のうちモデルが正例と予測できた割合（TP/(TP+FN)）",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-005",
+    "category": "ml-methods",
+    "format": "truefalse",
+    "text": "ランダムフォレストは、複数の決定木を並列に学習し、各木が異なるランダムなサブセットのデータと特徴量を使用するアンサンブル手法である。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "ランダムフォレストはバギングの一種で、各決定木はデータのブートストラップサンプリングとランダムに選択した特徴量のサブセットで学習する。複数の木の予測を多数決や平均で統合することで汎化性能を向上させる。",
+    "syllabus_ref": "アンサンブル学習 > バギング・ランダムフォレスト",
+    "basis_summary": "ランダムサンプリングと特徴量選択を用いた並列アンサンブル手法",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-006",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "サポートベクターマシン（SVM）において、マージンを最大化するために使用されるデータ点を何というか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "セントロイド"
+      },
+      {
+        "id": "b",
+        "text": "サポートベクター"
+      },
+      {
+        "id": "c",
+        "text": "アンカーポイント"
+      },
+      {
+        "id": "d",
+        "text": "カーネル点"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "SVMでは、クラス境界（超平面）に最も近いデータ点をサポートベクターと呼ぶ。決定境界はこれらのサポートベクターのみによって決まり、それらとの距離（マージン）を最大化することで分類器を構築する。",
+    "syllabus_ref": "機械学習の具体的手法 > SVM",
+    "basis_summary": "SVM決定境界を決定する境界近傍の代表データ点",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-007",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "主成分分析（PCA）の主な目的として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "データのクラスタリングを行い、グループ分けする"
+      },
+      {
+        "id": "b",
+        "text": "データの分散が最大になる方向を見つけ、次元を削減する"
+      },
+      {
+        "id": "c",
+        "text": "欠損値を補完してデータを完全にする"
+      },
+      {
+        "id": "d",
+        "text": "外れ値を検出して除去する"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "PCAはデータの分散が最大となる直交する方向（主成分）を順に求め、上位の主成分だけを残すことで次元削減を行う非監督学習手法。情報損失を最小化しつつ特徴量の数を減らすことができる。",
+    "syllabus_ref": "機械学習の具体的手法 > 次元削減・PCA",
+    "basis_summary": "分散最大方向の主成分を使い情報損失最小で次元削減",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-008",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "ナイーブベイズ分類器が「ナイーブ（単純）」と呼ばれる理由として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "計算が単純で処理速度が遅いため"
+      },
+      {
+        "id": "b",
+        "text": "特徴量同士が条件付き独立であるという単純な仮定を置くため"
+      },
+      {
+        "id": "c",
+        "text": "二値分類しか扱えない単純なモデルであるため"
+      },
+      {
+        "id": "d",
+        "text": "線形分離可能なデータにしか適用できないため"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "ナイーブベイズはベイズの定理に基づく分類器で、クラスが与えられたとき各特徴量が互いに条件付き独立であるという「ナイーブ（単純）」な仮定を置く。現実には成立しないことも多いが、実用上高精度を発揮する場合がある。",
+    "syllabus_ref": "機械学習の具体的手法 > ナイーブベイズ",
+    "basis_summary": "特徴量の条件付き独立を仮定するベイズ分類器",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-009",
+    "category": "ml-methods",
+    "format": "truefalse",
+    "text": "k近傍法（k-NN）は、予測時に訓練データ全体を参照する必要があるため、予測速度は訓練データ数に依存しない。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "false",
+    "explanation": "k-NNは遅延学習（怠惰学習）と呼ばれ、予測時に訓練データとの距離を全件計算する必要がある。そのため予測速度は訓練データ数に依存し、データ量が多いほど予測が遅くなる。",
+    "syllabus_ref": "機械学習の具体的手法 > k近傍法",
+    "basis_summary": "k-NNの予測速度は訓練データ数に正比例して低下する",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-010",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "勾配ブースティング（Gradient Boosting）の学習手順を最もよく表しているものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "複数のモデルを独立に並列学習し、結果を多数決で統合する"
+      },
+      {
+        "id": "b",
+        "text": "前の弱学習器の誤差（残差）を次の弱学習器が逐次的に補正していく"
+      },
+      {
+        "id": "c",
+        "text": "1つの強力なモデルを過学習しないよう正則化しながら学習する"
+      },
+      {
+        "id": "d",
+        "text": "データを階層的にクラスタリングしてから各クラスタで個別学習する"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "勾配ブースティングは逐次的アンサンブル手法で、各ステップで前の弱学習器の予測残差に対して新たな弱学習器を学習する。損失関数の勾配方向に弱学習器を加え続け、最終的に全モデルの和で予測する。",
+    "syllabus_ref": "アンサンブル学習 > ブースティング",
+    "basis_summary": "前モデルの残差を逐次補正する逐次アンサンブル手法",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-011",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "線形回帰モデルにおいて、目的変数の予測値と実際の値の差を最小化するために一般的に使われる損失関数はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "クロスエントロピー損失"
+      },
+      {
+        "id": "b",
+        "text": "平均二乗誤差（MSE）"
+      },
+      {
+        "id": "c",
+        "text": "ヒンジ損失"
+      },
+      {
+        "id": "d",
+        "text": "KLダイバージェンス"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "線形回帰では平均二乗誤差（MSE = Σ(y - ŷ)² / n）が標準的な損失関数として使われる。微分可能で扱いやすく、最小二乗法による解析的な解法も存在する。クロスエントロピーは分類問題に用いる。",
+    "syllabus_ref": "機械学習の具体的手法 > 線形回帰",
+    "basis_summary": "線形回帰の標準損失関数は予測と実値の差の二乗平均",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-012",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "ロジスティック回帰において、線形結合の出力を確率に変換するために使われる関数はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ReLU関数"
+      },
+      {
+        "id": "b",
+        "text": "シグモイド関数（ロジスティック関数）"
+      },
+      {
+        "id": "c",
+        "text": "ソフトマックス関数"
+      },
+      {
+        "id": "d",
+        "text": "tanh関数"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "ロジスティック回帰では線形結合 z = w⊤x + b の出力を、シグモイド関数 σ(z) = 1/(1+e^(-z)) に通すことで0〜1の確率に変換する。多クラス分類ではソフトマックス関数を使用する。",
+    "syllabus_ref": "機械学習の具体的手法 > ロジスティック回帰",
+    "basis_summary": "シグモイド関数で線形出力を0〜1の確率へ変換",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-013",
+    "category": "ml-methods",
+    "format": "truefalse",
+    "text": "決定木は特徴量のスケーリング（正規化・標準化）を行わなくても分類性能に影響しない。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "決定木は各ノードで特定の特徴量の閾値で分岐するため、特徴量の絶対的なスケールには依存しない。一方、SVMやk-NNや線形回帰などの距離・内積ベースの手法はスケーリングが性能に大きく影響する。",
+    "syllabus_ref": "機械学習の具体的手法 > 決定木",
+    "basis_summary": "決定木は閾値分岐のためスケーリングに依存しない",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-014",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "k平均法（k-means）クラスタリングにおいて、初期のクラスタ中心の設定が最終結果に影響する理由として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "k平均法は常に大域的最適解を保証するアルゴリズムだから"
+      },
+      {
+        "id": "b",
+        "text": "k平均法は局所最適解に収束する可能性があり、初期値によって異なる局所最適に達するから"
+      },
+      {
+        "id": "c",
+        "text": "初期中心の数がクラスタ数kを決定するから"
+      },
+      {
+        "id": "d",
+        "text": "初期中心が同一の場合に計算が発散するから"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "k平均法は各データ点を最近傍のクラスタ中心に割り当て、中心を更新するステップを繰り返すが、大域的最適を保証しない。初期中心の配置によって異なる局所最適解に収束するため、複数回の試行（k-means++など）が推奨される。",
+    "syllabus_ref": "機械学習の具体的手法 > k平均法",
+    "basis_summary": "k-meansは局所最適に陥るため初期値依存性がある",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-015",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "バギング（Bagging）とブースティング（Boosting）の違いとして正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "バギングは逐次学習、ブースティングは並列学習を行う"
+      },
+      {
+        "id": "b",
+        "text": "バギングは並列に独立した学習器を構築し、ブースティングは前の学習器の誤りに着目して逐次的に学習する"
+      },
+      {
+        "id": "c",
+        "text": "バギングはクラスタリングに、ブースティングは回帰にのみ使用できる"
+      },
+      {
+        "id": "d",
+        "text": "バギングは教師なし学習、ブースティングは教師あり学習の手法である"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "バギングはデータのブートストラップサンプリングで複数の学習器を並列・独立に学習し結果を統合する。ブースティングは前の学習器が誤分類したサンプルを重視して次の学習器を逐次的に学習する。両者ともに教師あり学習のアンサンブル手法。",
+    "syllabus_ref": "アンサンブル学習 > バギング・ブースティング",
+    "basis_summary": "バギングは並列独立学習、ブースティングは逐次誤差補正",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-016",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "2値分類における適合率（Precision）と再現率（Recall）のトレードオフを1つの指標で統合したものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "AUC-ROC"
+      },
+      {
+        "id": "b",
+        "text": "正解率（Accuracy）"
+      },
+      {
+        "id": "c",
+        "text": "F1スコア"
+      },
+      {
+        "id": "d",
+        "text": "対数損失（Log loss）"
+      }
+    ],
+    "correct_choice_id": "c",
+    "explanation": "F1スコアは適合率（Precision）と再現率（Recall）の調和平均 F1 = 2×(P×R)/(P+R) で、両者のバランスを1つの値で表す。クラス不均衡データの評価に適合率・再現率のトレードオフを考慮した指標として広く使われる。",
+    "syllabus_ref": "機械学習の基礎 > 評価指標",
+    "basis_summary": "適合率と再現率の調和平均でバランスを単一値化",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-017",
+    "category": "ml-methods",
+    "format": "truefalse",
+    "text": "強化学習では、エージェントが環境から報酬を受け取りながら試行錯誤を通じて最適な行動戦略（ポリシー）を学習する。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "強化学習はエージェント・環境・状態・行動・報酬から構成される。エージェントは各状態で行動を選択し環境から報酬を得る繰り返しにより、累積報酬を最大化するポリシー（方策）を学習する。正解ラベルは与えられない。",
+    "syllabus_ref": "機械学習の種類 > 強化学習",
+    "basis_summary": "試行錯誤と報酬フィードバックで最適方策を学習する枠組み",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-018",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "特徴量エンジニアリングにおいて、カテゴリ変数を機械学習モデルに入力するために各カテゴリを独立した二値の特徴量に変換する手法はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "標準化（Standardization）"
+      },
+      {
+        "id": "b",
+        "text": "ワンホットエンコーディング（One-hot encoding）"
+      },
+      {
+        "id": "c",
+        "text": "主成分分析（PCA）"
+      },
+      {
+        "id": "d",
+        "text": "ビニング（Binning）"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "ワンホットエンコーディングはカテゴリ変数の各カテゴリを1つの二値（0/1）の特徴量として表現する手法。例えば「赤・青・緑」を[1,0,0],[0,1,0],[0,0,1]に変換する。数値的な大小関係が生じないためカテゴリの順序を誤って学習させない。",
+    "syllabus_ref": "機械学習の基礎 > 特徴量エンジニアリング",
+    "basis_summary": "カテゴリ変数を順序なし二値ベクトルに変換する手法",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-019",
+    "category": "ml-methods",
+    "format": "single",
+    "text": "教師なし学習の代表的な手法として正しい組み合わせはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "k平均法とPCA"
+      },
+      {
+        "id": "b",
+        "text": "ランダムフォレストとSVM"
+      },
+      {
+        "id": "c",
+        "text": "ロジスティック回帰と線形回帰"
+      },
+      {
+        "id": "d",
+        "text": "Q学習とポリシー勾配法"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "k平均法（クラスタリング）とPCA（次元削減）はいずれも正解ラベルを必要とせずデータの構造を発見する教師なし学習の代表的手法。ランダムフォレスト・SVMは教師あり学習、Q学習・ポリシー勾配法は強化学習の手法。",
+    "syllabus_ref": "機械学習の種類 > 教師なし学習",
+    "basis_summary": "ラベルなしでデータ構造を発見するクラスタリング・次元削減",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ml-020",
+    "category": "ml-methods",
+    "format": "truefalse",
+    "text": "ROC曲線のAUC（曲線下面積）が0.5に近い場合、そのモデルはランダム予測と同程度の性能しかないことを示す。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "ROC曲線はFPR（偽陽性率）を横軸、TPR（真陽性率）を縦軸にとる。AUC=1.0が完全な分類、AUC=0.5はランダム予測に相当する対角線を意味する。AUCが0.5に近いほどモデルの識別力が低く、ランダム予測と区別がつかない。",
+    "syllabus_ref": "機械学習の基礎 > 評価指標・ROC曲線",
+    "basis_summary": "AUC=0.5はランダム予測相当で識別能力なしを示す",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-001",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "ニューラルネットワークにおいて、入力層・隠れ層・出力層を持つ多層構造を何と呼ぶか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "フィードフォワードネットワーク（多層パーセプトロン）"
+      },
+      {
+        "id": "b",
+        "text": "リカレントニューラルネットワーク"
+      },
+      {
+        "id": "c",
+        "text": "ボルツマンマシン"
+      },
+      {
+        "id": "d",
+        "text": "ホップフィールドネットワーク"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "入力から出力へ一方向に信号が流れる多層構造はフィードフォワードネットワーク（MLP）と呼ばれる。リカレントは時系列向けのループ構造、ボルツマンマシンは確率的モデル、ホップフィールドは連想記憶モデルである。",
+    "syllabus_ref": "ディープラーニングの概要 > ニューラルネットワーク基礎",
+    "basis_summary": "MLP：入力→隠れ層→出力の一方向伝達構造",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-002",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "ReLU活性化関数の定義として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "f(x) = 1 / (1 + exp(-x))"
+      },
+      {
+        "id": "b",
+        "text": "f(x) = max(0, x)"
+      },
+      {
+        "id": "c",
+        "text": "f(x) = (exp(x) - exp(-x)) / (exp(x) + exp(-x))"
+      },
+      {
+        "id": "d",
+        "text": "f(x) = exp(x_i) / Σexp(x_j)"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "ReLU（Rectified Linear Unit）はf(x)=max(0,x)と定義され、正の入力をそのまま出力し負の入力を0にする。aはシグモイド、cはtanh、dはsoftmaxの定義である。",
+    "syllabus_ref": "ディープラーニングの概要 > 活性化関数（ReLU）",
+    "basis_summary": "ReLU：f(x)=max(0,x)、負値をゼロにクランプ",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-003",
+    "category": "dl-overview",
+    "format": "truefalse",
+    "text": "シグモイド関数の出力値は常に0以上1以下の範囲に収まる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "シグモイド関数σ(x)=1/(1+exp(-x))は、xがどんな実数であっても出力が(0,1)の開区間に収まる。厳密には0と1は含まないが、実用上「0以上1以下」と表現される。",
+    "syllabus_ref": "ディープラーニングの概要 > 活性化関数（シグモイド）",
+    "basis_summary": "シグモイド出力域は(0,1)の開区間",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-004",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "多クラス分類問題の出力層でよく使われ、各クラスの出力値の総和が1になる活性化関数はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ReLU"
+      },
+      {
+        "id": "b",
+        "text": "tanh"
+      },
+      {
+        "id": "c",
+        "text": "softmax"
+      },
+      {
+        "id": "d",
+        "text": "シグモイド"
+      }
+    ],
+    "correct_choice_id": "c",
+    "explanation": "softmax関数はexp(x_i)/Σexp(x_j)で定義され、全クラスの出力和が1になるため確率分布として解釈できる。多クラス分類の出力層に標準的に使用される。",
+    "syllabus_ref": "ディープラーニングの概要 > 活性化関数（softmax）",
+    "basis_summary": "softmax：出力総和=1、多クラス分類の確率表現",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-005",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "誤差逆伝播法（バックプロパゲーション）において主に利用される数学的ルールはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "テイラー展開"
+      },
+      {
+        "id": "b",
+        "text": "連鎖律（チェーンルール）"
+      },
+      {
+        "id": "c",
+        "text": "ラグランジュ乗数法"
+      },
+      {
+        "id": "d",
+        "text": "フーリエ変換"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "誤差逆伝播法は合成関数の微分（連鎖律）を用いて出力から入力方向へ勾配を伝播させる。各層のパラメータに対する損失の偏微分をチェーンルールで再帰的に計算する。",
+    "syllabus_ref": "ディープラーニングの概要 > 誤差逆伝播法",
+    "basis_summary": "バックプロパゲーション＝連鎖律による勾配の後退計算",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-006",
+    "category": "dl-overview",
+    "format": "truefalse",
+    "text": "勾配消失問題は、シグモイド関数を深い層に重ねた場合に特に起こりやすい。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "シグモイド関数の勾配は最大0.25程度であり、層を重ねると逆伝播時に勾配が掛け算で急速に小さくなる。ReLUはこの問題を緩和するために広く採用されている。",
+    "syllabus_ref": "ディープラーニングの概要 > 勾配消失問題",
+    "basis_summary": "シグモイドの小さな勾配が深い層で積算されゼロに近づく",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-007",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "勾配爆発問題への対策として最も一般的に使われる手法はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "勾配クリッピング（Gradient Clipping）"
+      },
+      {
+        "id": "b",
+        "text": "学習率を増加させる"
+      },
+      {
+        "id": "c",
+        "text": "ミニバッチサイズを小さくする"
+      },
+      {
+        "id": "d",
+        "text": "活性化関数をシグモイドに変更する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "勾配クリッピングは勾配のノルムが閾値を超えた際にスケールダウンする手法で、RNNなど深いネットワークでの勾配爆発防止に広く使われる。学習率増加は逆効果となる。",
+    "syllabus_ref": "ディープラーニングの概要 > 勾配爆発問題",
+    "basis_summary": "勾配クリッピング：ノルム超過時に勾配をスケール縮小",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-008",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "バッチ正規化（Batch Normalization）の主な効果として誤っているものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "内部共変量シフトを低減する"
+      },
+      {
+        "id": "b",
+        "text": "学習を安定化・高速化する"
+      },
+      {
+        "id": "c",
+        "text": "正則化効果によって過学習を抑制することがある"
+      },
+      {
+        "id": "d",
+        "text": "バッチサイズを1にした場合でも完全に同じ効果が得られる"
+      }
+    ],
+    "correct_choice_id": "d",
+    "explanation": "バッチ正規化はミニバッチ内の統計量（平均・分散）を使って正規化するため、バッチサイズが1だと統計量の推定が不安定になり同等の効果は得られない。Layer Normalizationがその代替として使われる。",
+    "syllabus_ref": "ディープラーニングの概要 > バッチ正規化",
+    "basis_summary": "BN：ミニバッチ統計を使うためバッチサイズ1では機能しない",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-009",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "ドロップアウト（Dropout）を学習時に適用する目的として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "計算量を削減してモデルを軽量化する"
+      },
+      {
+        "id": "b",
+        "text": "ランダムにニューロンを無効化してアンサンブル的効果を得て過学習を抑制する"
+      },
+      {
+        "id": "c",
+        "text": "勾配消失問題を完全に解消する"
+      },
+      {
+        "id": "d",
+        "text": "学習データを水増し（データ拡張）する"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "ドロップアウトは学習時にランダムに一定割合のニューロンを無効化する。これにより特定ニューロンへの過依存を防ぎ、複数の部分ネットワークのアンサンブル学習に相当する効果で過学習を抑制する。",
+    "syllabus_ref": "ディープラーニングの概要 > ドロップアウト",
+    "basis_summary": "ドロップアウト：確率的ニューロン無効化による過学習抑制",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-010",
+    "category": "dl-overview",
+    "format": "truefalse",
+    "text": "ドロップアウトは推論（テスト）時にも学習時と同じ確率でニューロンを無効化する必要がある。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "false",
+    "explanation": "推論時はドロップアウトを適用せず全ニューロンを使用する。ただし学習時にドロップした割合（ドロップ率p）に応じてスケーリングするか、Inverted Dropoutで学習時に補正する。",
+    "syllabus_ref": "ディープラーニングの概要 > ドロップアウト",
+    "basis_summary": "推論時はDropout非適用、全ニューロンをスケール済みで利用",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-011",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "Xavier初期化（Glorot初期化）が設計された主な目的はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "重みをすべてゼロに設定して対称性を破る"
+      },
+      {
+        "id": "b",
+        "text": "順伝播・逆伝播の両方で信号の分散を層をまたいで維持する"
+      },
+      {
+        "id": "c",
+        "text": "ReLU活性化関数の特性に合わせて重みを大きめに初期化する"
+      },
+      {
+        "id": "d",
+        "text": "バッチ正規化の代替として内部共変量シフトを抑制する"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "Xavier初期化は前後の層のユニット数（fan_in, fan_out）を考慮した分散で重みを初期化し、順伝播・逆伝播どちらでも信号の分散がほぼ一定に保たれるよう設計されている。tanhなど線形に近い活性化関数に向いている。",
+    "syllabus_ref": "ディープラーニングの概要 > 重み初期化（Xavier）",
+    "basis_summary": "Xavier初期化：fan_in/fan_outで分散調整、信号の分散を保持",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-012",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "He初期化がXavier初期化より適しているとされる活性化関数はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "tanh"
+      },
+      {
+        "id": "b",
+        "text": "シグモイド"
+      },
+      {
+        "id": "c",
+        "text": "ReLU"
+      },
+      {
+        "id": "d",
+        "text": "softmax"
+      }
+    ],
+    "correct_choice_id": "c",
+    "explanation": "He初期化は分散を2/fan_inとしてReLUが負側を0にカットすることを考慮して設計されている。ReLU使用時にXavier初期化より安定した学習が得られる。",
+    "syllabus_ref": "ディープラーニングの概要 > 重み初期化（He）",
+    "basis_summary": "He初期化：ReLUの半分ゼロ化を考慮した分散2/fan_in",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-013",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "確率的勾配降下法（SGD）において、1回の重み更新に使用するデータ件数の説明として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "必ず訓練データ全件を使用する"
+      },
+      {
+        "id": "b",
+        "text": "必ず1件だけを使用する"
+      },
+      {
+        "id": "c",
+        "text": "1件〜全件の範囲で設定できるミニバッチサイズを使用する"
+      },
+      {
+        "id": "d",
+        "text": "検証データのみを使用する"
+      }
+    ],
+    "correct_choice_id": "c",
+    "explanation": "広義のSGDは1件（純粋な確率的）から全件（バッチ）まで対応し、実用的にはミニバッチSGDとして数十〜数百件単位で更新する。バッチサイズはハイパーパラメータとして調整する。",
+    "syllabus_ref": "ディープラーニングの概要 > 最適化手法（SGD）",
+    "basis_summary": "SGD：1件〜全件のミニバッチで逐次的に重みを更新",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-014",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "Adam最適化手法の特徴として正しい説明はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "全パラメータに同一の固定学習率を使用する"
+      },
+      {
+        "id": "b",
+        "text": "勾配の1次モーメント（平均）と2次モーメント（分散）の両方を適応的に利用する"
+      },
+      {
+        "id": "c",
+        "text": "モーメンタムのみを使用しRMSPropの要素は含まない"
+      },
+      {
+        "id": "d",
+        "text": "勾配の符号のみを用いてパラメータを更新する"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "Adamは勾配の1次モーメント（Momentum相当）と2次モーメント（RMSProp相当）を組み合わせ、パラメータごとに適応的な学習率を実現する。バイアス補正も行うため初期学習が安定する。",
+    "syllabus_ref": "ディープラーニングの概要 > 最適化手法（Adam）",
+    "basis_summary": "Adam：1次・2次モーメント適応でパラメータ別学習率を実現",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-015",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "回帰問題の損失関数として使われる平均二乗誤差（MSE）の式として正しいものはどれか。ただしyは正解値、ŷは予測値、nはサンプル数とする。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "(1/n) Σ|y_i - ŷ_i|"
+      },
+      {
+        "id": "b",
+        "text": "(1/n) Σ(y_i - ŷ_i)²"
+      },
+      {
+        "id": "c",
+        "text": "-Σ y_i log(ŷ_i)"
+      },
+      {
+        "id": "d",
+        "text": "Σ max(0, 1 - y_i ŷ_i)"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "MSEは各サンプルの予測誤差を二乗してその平均を取る損失関数。aは平均絶対誤差（MAE）、cは交差エントロピー、dはヒンジ損失である。MSEは微分可能で最適化しやすい。",
+    "syllabus_ref": "ディープラーニングの概要 > 損失関数（MSE）",
+    "basis_summary": "MSE=(1/n)Σ(y-ŷ)²、回帰問題に標準的に使用",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-016",
+    "category": "dl-overview",
+    "format": "truefalse",
+    "text": "二値分類問題では、交差エントロピー損失は平均二乗誤差（MSE）より一般的に適しているとされる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "二値分類でシグモイド出力を使う場合、交差エントロピーは対数を用いてMSEより勾配が消えにくく学習が安定する。MSEをシグモイドと組み合わせると勾配が小さくなりやすい問題がある。",
+    "syllabus_ref": "ディープラーニングの概要 > 損失関数（交差エントロピー）",
+    "basis_summary": "交差エントロピー：分類問題でMSEより勾配が適切に流れる",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-017",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "ハイパーパラメータとモデルパラメータの違いを説明した記述として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "モデルパラメータは学習前に人間が設定し、ハイパーパラメータは学習データから自動的に決まる"
+      },
+      {
+        "id": "b",
+        "text": "ハイパーパラメータは学習前に人間が設定し、モデルパラメータは学習データから自動的に決まる"
+      },
+      {
+        "id": "c",
+        "text": "両者ともに学習データから自動的に決定される"
+      },
+      {
+        "id": "d",
+        "text": "両者ともに学習前に人間が設定する必要がある"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "学習率・バッチサイズ・層数などのハイパーパラメータは学習前に人間が設定する。重み・バイアスなどのモデルパラメータは損失関数の最小化を通じて学習データから自動決定される。",
+    "syllabus_ref": "ディープラーニングの概要 > ハイパーパラメータ",
+    "basis_summary": "ハイパーパラメータ：人間設定、モデルパラメータ：学習で決定",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-018",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "過学習（Overfitting）が発生している状態を説明する記述として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "訓練誤差と検証誤差がともに高い状態"
+      },
+      {
+        "id": "b",
+        "text": "訓練誤差は低いが検証誤差が高い状態"
+      },
+      {
+        "id": "c",
+        "text": "訓練誤差は高いが検証誤差が低い状態"
+      },
+      {
+        "id": "d",
+        "text": "訓練誤差と検証誤差がともに低い状態"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "過学習はモデルが訓練データに過度に適合し汎化性能を失った状態。訓練誤差は小さくなるが未知データ（検証データ）での誤差が大きくなる。aはアンダーフィッティング、dは理想的な状態。",
+    "syllabus_ref": "ディープラーニングの概要 > 過学習対策",
+    "basis_summary": "過学習：訓練誤差↓・検証誤差↑という乖離が特徴",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-019",
+    "category": "dl-overview",
+    "format": "single",
+    "text": "Early Stoppingを使った学習の停止基準として最も一般的なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "訓練損失が一定の閾値を下回ったとき"
+      },
+      {
+        "id": "b",
+        "text": "検証損失が改善されなくなってから一定のエポック数が経過したとき"
+      },
+      {
+        "id": "c",
+        "text": "学習率が設定された最小値を下回ったとき"
+      },
+      {
+        "id": "d",
+        "text": "モデルのパラメータ数が上限に達したとき"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "Early Stoppingは検証損失（または検証精度）を監視し、一定エポック数（patience）改善がなければ学習を打ち切る手法。訓練損失ではなく検証損失を基準にすることで過学習を防ぐ。",
+    "syllabus_ref": "ディープラーニングの概要 > Early Stopping",
+    "basis_summary": "Early Stopping：検証損失のpatienceエポック無改善で学習停止",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlo-020",
+    "category": "dl-overview",
+    "format": "truefalse",
+    "text": "Momentum（モーメンタム）最適化では、前ステップの更新方向を考慮することで局所最適に陥りにくくなる効果が期待できる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "Momentumは過去の勾配の指数移動平均を利用して更新方向に慣性を持たせる。これにより平坦な領域や小さな局所最適を乗り越えやすくなり、通常のSGDより収束が速くなることが多い。",
+    "syllabus_ref": "ディープラーニングの概要 > 最適化手法（Momentum）",
+    "basis_summary": "Momentum：過去勾配の慣性で局所最適を乗り越えやすくする",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-001",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "畳み込みニューラルネットワーク（CNN）において、入力画像のサイズが28×28、フィルタサイズが3×3、パディングなし、ストライド1の場合、畳み込み後の特徴マップのサイズはいくつか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "26×26"
+      },
+      {
+        "id": "b",
+        "text": "28×28"
+      },
+      {
+        "id": "c",
+        "text": "30×30"
+      },
+      {
+        "id": "d",
+        "text": "25×25"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "畳み込み後のサイズは (入力サイズ - フィルタサイズ + 2×パディング) / ストライド + 1 で計算する。(28 - 3 + 0) / 1 + 1 = 26 となり、26×26が正解。",
+    "syllabus_ref": "ディープラーニングの手法 > CNN > 畳み込み層",
+    "basis_summary": "畳み込み後サイズ=(入力-フィルタ+2P)/S+1",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-002",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "CNNにおけるマックスプーリング（Max Pooling）の主な目的として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "特徴マップの空間的な次元を削減し、位置不変性を獲得する"
+      },
+      {
+        "id": "b",
+        "text": "チャンネル数を増加させてより多くの特徴を抽出する"
+      },
+      {
+        "id": "c",
+        "text": "バッチ内のサンプル間で特徴を正規化する"
+      },
+      {
+        "id": "d",
+        "text": "勾配消失問題を直接解決するために使用される"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "マックスプーリングはプール領域内の最大値を取り出すことで特徴マップの空間サイズを縮小し、小さな位置変動に対する不変性（位置不変性）を獲得する。チャンネル数は変化しない。",
+    "syllabus_ref": "ディープラーニングの手法 > CNN > プーリング層",
+    "basis_summary": "Max Poolingは空間次元削減と位置不変性の獲得",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-003",
+    "category": "dl-methods",
+    "format": "truefalse",
+    "text": "RNN（再帰型ニューラルネットワーク）は、時系列データの各タイムステップで同一の重みパラメータを共有して使用する。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "RNNは時系列の各タイムステップで同じ重み行列を再帰的に適用する。これにより可変長の系列を処理でき、パラメータ数を一定に保つことができる。これを重み共有と呼ぶ。",
+    "syllabus_ref": "ディープラーニングの手法 > RNN",
+    "basis_summary": "RNNは全タイムステップで重みを共有する",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-004",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "LSTMがバニラRNNに比べて長期依存性を学習しやすい主な理由はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "セルステートと忘却ゲートにより、勾配が長い系列でも消失しにくい経路が確保されているため"
+      },
+      {
+        "id": "b",
+        "text": "層の数をRNNより多く積み重ねることができるため"
+      },
+      {
+        "id": "c",
+        "text": "双方向に系列を処理する仕組みが標準で組み込まれているため"
+      },
+      {
+        "id": "d",
+        "text": "活性化関数にReLUを使用しているため、勾配が消失しないため"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "LSTMのセルステートは加算的な更新経路を持ち、忘却ゲートが1に近い場合は勾配がほぼそのまま伝播する。これにより通常のRNNで起きる勾配消失が緩和され、長期依存性を学習しやすくなる。",
+    "syllabus_ref": "ディープラーニングの手法 > LSTM",
+    "basis_summary": "セルステートと忘却ゲートが勾配消失を緩和",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-005",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "GRU（Gated Recurrent Unit）がLSTMと比較して持つ構造的な特徴として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "セルステートを持たず、更新ゲートとリセットゲートの2つのゲートで構成される"
+      },
+      {
+        "id": "b",
+        "text": "入力ゲート・忘却ゲート・出力ゲートの3つのゲートに加えてセルステートを持つ"
+      },
+      {
+        "id": "c",
+        "text": "ゲートを一切持たず、純粋に再帰接続のみで長期依存性を学習する"
+      },
+      {
+        "id": "d",
+        "text": "注意機構（Attention）を内蔵し、重要なタイムステップを自動選択する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "GRUはLSTMを簡略化したモデルで、セルステートを持たず、更新ゲートとリセットゲートの2つのみで構成される。パラメータ数が少なく計算効率が高い。選択肢bはLSTMの説明。",
+    "syllabus_ref": "ディープラーニングの手法 > GRU",
+    "basis_summary": "GRUは更新・リセットゲートの2ゲート構成",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-006",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "Transformerのマルチヘッドアテンション（Multi-Head Attention）において、複数のヘッドを用いる主な利点はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "異なる表現部分空間で並列に注意を計算することで、多様な依存関係を同時に捉えられる"
+      },
+      {
+        "id": "b",
+        "text": "各ヘッドが異なる時刻のトークンを担当し、計算を分散させることで高速化できる"
+      },
+      {
+        "id": "c",
+        "text": "ヘッド数を増やすほどモデルのパラメータ数を削減できる"
+      },
+      {
+        "id": "d",
+        "text": "各ヘッドが独立したポジショナルエンコーディングを学習できる"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "マルチヘッドアテンションはクエリ・キー・バリューを複数の低次元部分空間に射影し、各ヘッドで独立にアテンションを計算する。異なる種類の関係（構文・意味など）を同時に捉えられるのが利点。",
+    "syllabus_ref": "ディープラーニングの手法 > Transformer > Multi-Head Attention",
+    "basis_summary": "複数ヘッドで異なる表現空間の依存関係を並列捕捉",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-007",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "TransformerにおけるSelf-Attentionのスケーリング係数として使われる値はどれか。ここでdkはキーベクトルの次元数とする。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "√dk で除算する"
+      },
+      {
+        "id": "b",
+        "text": "dk で除算する"
+      },
+      {
+        "id": "c",
+        "text": "dk² で除算する"
+      },
+      {
+        "id": "d",
+        "text": "log(dk) で除算する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "Self-Attentionではクエリとキーの内積をキー次元数dkの平方根√dkで除算してスケーリングする。次元数が大きいと内積の値が大きくなりすぎてSoftmaxの勾配が消失するため、このスケーリングが必要。",
+    "syllabus_ref": "ディープラーニングの手法 > Transformer > Self-Attention",
+    "basis_summary": "Self-Attentionは内積を√dkで割ってスケール調整",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-008",
+    "category": "dl-methods",
+    "format": "truefalse",
+    "text": "BERTは事前学習において、マスクされたトークンの予測（Masked Language Model）と次の文の予測（Next Sentence Prediction）の2タスクを同時に学習する。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "BERTの事前学習はMLM（マスクされた単語を予測）とNSP（2文が連続するかを判定）の2つの目的関数で構成される。これにより双方向の文脈表現を獲得する。",
+    "syllabus_ref": "ディープラーニングの手法 > BERT",
+    "basis_summary": "BERTはMLMとNSPの2タスクで事前学習",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-009",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "GPTシリーズのアーキテクチャの特徴として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Transformerのデコーダ部分をベースにした自己回帰型言語モデルで、次のトークンを逐次予測する"
+      },
+      {
+        "id": "b",
+        "text": "Transformerのエンコーダ部分のみを使い、入力全体の双方向文脈を同時に処理する"
+      },
+      {
+        "id": "c",
+        "text": "エンコーダとデコーダの両方を持ち、翻訳専用に設計されたモデルである"
+      },
+      {
+        "id": "d",
+        "text": "RNNベースの構造にアテンション機構を追加したハイブリッドモデルである"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "GPTはTransformerのデコーダブロックを積み重ねた自己回帰型モデルで、過去のトークンのみを参照して次のトークンを予測する。BERTがエンコーダベースなのに対し、GPTはデコーダベースである。",
+    "syllabus_ref": "ディープラーニングの手法 > GPT",
+    "basis_summary": "GPTはデコーダベースの自己回帰型言語モデル",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-010",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "ResNetで導入されたスキップ接続（残差接続）の主な効果はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "恒等写像の学習経路を確保することで勾配消失を緩和し、非常に深いネットワークの学習を可能にする"
+      },
+      {
+        "id": "b",
+        "text": "フィルタ数を自動的に増やして表現能力を高める"
+      },
+      {
+        "id": "c",
+        "text": "バッチ正規化の効果を持ち、学習の安定性を高める"
+      },
+      {
+        "id": "d",
+        "text": "プーリング層を不要にし、計算コストを削減する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "スキップ接続は入力xを数層後に加算する構造で、F(x)+xを学習する。これにより勾配が直接伝わる経路が生まれ、100層以上の深いネットワークでも勾配消失せずに学習できるようになった。",
+    "syllabus_ref": "ディープラーニングの手法 > ResNet",
+    "basis_summary": "スキップ接続が勾配消失を緩和し深いNetを可能に",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-011",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "MobileNetが軽量化のために採用している主な技術はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Depthwise Separable Convolutionにより通常の畳み込みを深さ方向と点方向に分解する"
+      },
+      {
+        "id": "b",
+        "text": "スキップ接続を除去してパラメータ数を削減する"
+      },
+      {
+        "id": "c",
+        "text": "プーリング層を増やして特徴マップを早期に縮小する"
+      },
+      {
+        "id": "d",
+        "text": "全結合層を使用せず、グローバル平均プーリングのみで分類を行う"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "MobileNetの核心はDepthwise Separable Convolutionで、チャンネルごとの深さ方向畳み込み（Depthwise）と1×1畳み込み（Pointwise）に分解する。これにより計算量とパラメータ数を大幅に削減できる。",
+    "syllabus_ref": "ディープラーニングの手法 > MobileNet",
+    "basis_summary": "Depthwise Separable Convで計算量を大幅削減",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-012",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "GAN（敵対的生成ネットワーク）の学習において、生成器（Generator）と識別器（Discriminator）の役割として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "生成器は本物らしいデータを生成しようとし、識別器は本物と偽物を見分けようとする対立的な学習を行う"
+      },
+      {
+        "id": "b",
+        "text": "生成器はノイズを除去し、識別器は生成器の損失を計算する補助モジュールとして機能する"
+      },
+      {
+        "id": "c",
+        "text": "生成器と識別器は同一のネットワークを共有し、タスクによって役割を切り替える"
+      },
+      {
+        "id": "d",
+        "text": "識別器が先に収束した後、生成器が識別器の重みをコピーして初期化される"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "GANは生成器と識別器のミニマックスゲームで構成される。生成器はランダムノイズから本物と見分けがつかないデータを生成し、識別器は本物か偽物かを判定する。両者が競い合うことでリアルなデータが生成される。",
+    "syllabus_ref": "ディープラーニングの手法 > GAN",
+    "basis_summary": "GANは生成器と識別器のミニマックスゲーム",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-013",
+    "category": "dl-methods",
+    "format": "truefalse",
+    "text": "VAE（変分オートエンコーダ）では、潜在空間の表現として点ではなく確率分布のパラメータ（平均と分散）を出力し、その分布からサンプリングして復元を行う。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "VAEのエンコーダは潜在変数の事後分布（通常は正規分布）の平均μと分散σ²を出力し、再パラメータ化トリックでサンプリングしてデコーダに渡す。これにより潜在空間が連続的になり生成が可能になる。",
+    "syllabus_ref": "ディープラーニングの手法 > VAE",
+    "basis_summary": "VAEは潜在空間を確率分布として表現する",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-014",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "Word2Vecのスキップグラム（Skip-gram）モデルの学習方法として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "中心単語から周辺単語を予測するように学習し、共起関係を単語ベクトルに埋め込む"
+      },
+      {
+        "id": "b",
+        "text": "周辺単語から中心単語を予測するように学習するCBOWモデルと同じ構造を持つ"
+      },
+      {
+        "id": "c",
+        "text": "単語の出現頻度行列を主成分分析で次元削減して単語ベクトルを得る"
+      },
+      {
+        "id": "d",
+        "text": "文書全体のTF-IDFスコアを用いて単語の意味を数値化する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "Skip-gramは1つの中心単語を入力として周辺（コンテキスト）単語を予測するタスクで学習する。対するCBOWは周辺単語から中心単語を予測する。Skip-gramは低頻度語に強い傾向がある。",
+    "syllabus_ref": "ディープラーニングの手法 > Word2Vec",
+    "basis_summary": "Skip-gramは中心語から周辺語を予測して学習",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-015",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "Seq2Seqモデルにアテンション機構を追加することで改善される主な問題はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "エンコーダの最終隠れ状態のみに入力全体の情報を圧縮する固定長ボトルネックの問題"
+      },
+      {
+        "id": "b",
+        "text": "デコーダが常に同じ単語を繰り返して出力するループの問題"
+      },
+      {
+        "id": "c",
+        "text": "エンコーダとデコーダが異なる語彙を使用して通信できない問題"
+      },
+      {
+        "id": "d",
+        "text": "学習時と推論時で入力系列の長さが異なる場合に対応できない問題"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "基本Seq2Seqでは入力系列全体をエンコーダの最終隠れ状態1つに圧縮するため長い文では情報が失われる（ボトルネック問題）。アテンション機構を追加することで、デコーダが各ステップで入力の全時刻の隠れ状態を参照できるようになる。",
+    "syllabus_ref": "ディープラーニングの手法 > Seq2Seq > Attention",
+    "basis_summary": "Attentionは固定長ボトルネックを解消する",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-016",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "Transformerにおける位置エンコーディング（Positional Encoding）が必要な理由はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Self-Attentionはトークンの順序情報を持たないため、位置情報を明示的に付加する必要があるから"
+      },
+      {
+        "id": "b",
+        "text": "単語埋め込みベクトルの次元数を増やして表現能力を高めるために使用されるから"
+      },
+      {
+        "id": "c",
+        "text": "バッチ内の異なる長さの系列を同じ長さに揃えるためのパディングに使用されるから"
+      },
+      {
+        "id": "d",
+        "text": "マルチヘッドアテンションの各ヘッドを異なる位置に対応させるために使用されるから"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "Self-Attentionの計算は順列不変（トークンの並び替えに対して結果が変わらない）で、本来は位置情報を持たない。そのため正弦波関数や学習済みベクトルなどで位置エンコーディングを単語埋め込みに加算して順序情報を与える。",
+    "syllabus_ref": "ディープラーニングの手法 > Transformer > 位置エンコーディング",
+    "basis_summary": "Self-Attentionは順序不変なため位置情報を外部付加",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-017",
+    "category": "dl-methods",
+    "format": "truefalse",
+    "text": "拡散モデル（Diffusion Model）は、データにノイズを段階的に加えていく正方向過程と、そのノイズを段階的に除去して元のデータを復元する逆方向過程をニューラルネットワークで学習する。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "拡散モデルは正方向過程（データにガウスノイズを段階的に加える）と逆方向過程（各ステップのノイズを予測して除去）で構成される。ニューラルネットワークが逆方向のノイズ除去を学習し、ランダムノイズから高品質なデータを生成できる。",
+    "syllabus_ref": "ディープラーニングの手法 > Diffusionモデル",
+    "basis_summary": "拡散モデルはノイズ付加と除去の2過程で学習",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-018",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "U-Netアーキテクチャの特徴として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "エンコーダとデコーダがスキップ接続で対称につながれており、高解像度の位置情報を保持しながらセグメンテーションを行う"
+      },
+      {
+        "id": "b",
+        "text": "複数のResNetブロックをU字型に積み重ねた構造で、画像分類に特化している"
+      },
+      {
+        "id": "c",
+        "text": "エンコーダのみからなる構造で、ダウンサンプリングのみを行うことで特徴抽出を効率化する"
+      },
+      {
+        "id": "d",
+        "text": "2つのGANを組み合わせたアーキテクチャで、画像から画像への変換を行う"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "U-Netはエンコーダ（収縮パス）とデコーダ（拡張パス）がスキップ接続で対応するレイヤーと結合する対称構造を持つ。スキップ接続により細かい位置情報が保持され、医療画像セグメンテーションなどで高精度を実現する。",
+    "syllabus_ref": "ディープラーニングの手法 > U-Net",
+    "basis_summary": "U-Netはスキップ接続付きエンコーダ・デコーダ構造",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-019",
+    "category": "dl-methods",
+    "format": "single",
+    "text": "転移学習（Transfer Learning）においてファインチューニング（Fine-tuning）を行う際の一般的なアプローチとして最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "事前学習済みモデルの下位層の学習率を低く設定し、上位層（タスク固有の層）は高い学習率で更新する"
+      },
+      {
+        "id": "b",
+        "text": "事前学習済みモデルのすべての重みを固定し、新たに追加した層のみを最初から高い学習率で学習する"
+      },
+      {
+        "id": "c",
+        "text": "事前学習済みモデルの重みをランダムに初期化し直してから、新しいタスクで再学習する"
+      },
+      {
+        "id": "d",
+        "text": "事前学習済みモデルの上位層を固定し、下位層のみを大きな学習率で更新する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "ファインチューニングでは一般的に下位層（汎用的な特徴を学習）は小さな学習率で保持し、上位層（タスク固有）は高めの学習率で調整する。これにより事前学習で得た汎用知識を崩さずに新タスクに適応できる。",
+    "syllabus_ref": "ディープラーニングの手法 > 転移学習 > ファインチューニング",
+    "basis_summary": "下位層は低学習率・上位層は高学習率が基本戦略",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dlm-020",
+    "category": "dl-methods",
+    "format": "truefalse",
+    "text": "GloVeはWord2Vecとは異なり、コーパス全体の単語共起統計行列を分解することで単語ベクトルを学習するアプローチを採用している。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "GloVe（Global Vectors）はコーパス全体の単語共起行列の統計情報を利用して単語ベクトルを学習する。Word2Vecが局所的な文脈ウィンドウの予測タスクで学習するのに対し、GloVeはグローバルな共起統計を明示的に活用する点が異なる。",
+    "syllabus_ref": "ディープラーニングの手法 > GloVe",
+    "basis_summary": "GloVeはコーパス全体の共起統計を用いてベクトル学習",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-001",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "YOLO（You Only Look Once）物体検出アルゴリズムが従来の2段階検出手法（Faster R-CNNなど）と比べて優れている主な特徴はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1つのネットワークパスで全物体を同時に検出するため、推論速度が大幅に高い"
+      },
+      {
+        "id": "b",
+        "text": "2段階の候補領域生成により検出精度が常に高い"
+      },
+      {
+        "id": "c",
+        "text": "アンカーボックスを使用しないため実装が単純である"
+      },
+      {
+        "id": "d",
+        "text": "画像全体を超高解像度でタイル分割して精度を高める"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "YOLOは画像をグリッドに分割して1回のネットワーク推論でバウンディングボックスとクラスを同時予測するため、推論が高速。Faster R-CNNはRegion Proposal Networkで候補領域を生成してから分類する2段階処理で精度は高いが速度は遅い。",
+    "syllabus_ref": "ディープラーニングの応用 / 画像認識 / 物体検出",
+    "basis_summary": "YOLO：1回推論で全物体同時検出→高速",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-002",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "意味的セグメンテーション（Semantic Segmentation）とインスタンスセグメンテーション（Instance Segmentation）の違いとして正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "意味的セグメンテーションはピクセルをクラスに分類するが、同クラスの異なる個体を区別しない。インスタンスセグメンテーションは個体ごとに区別する"
+      },
+      {
+        "id": "b",
+        "text": "意味的セグメンテーションは物体の輪郭のみを検出し、インスタンスセグメンテーションは全ピクセルを分類する"
+      },
+      {
+        "id": "c",
+        "text": "意味的セグメンテーションは個体を区別し、インスタンスセグメンテーションはクラスのみを識別する"
+      },
+      {
+        "id": "d",
+        "text": "両者の違いはなく、使用するモデルの規模が異なるだけである"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "意味的セグメンテーションは各ピクセルにクラスラベルを付けるが、同クラスの物体（例：複数の人）を区別しない。インスタンスセグメンテーションはさらに個体単位でマスクを生成し（例：人1・人2を分けて識別）、各インスタンスを区別する。",
+    "syllabus_ref": "ディープラーニングの応用 / 画像認識 / セグメンテーション",
+    "basis_summary": "Semanticはクラス識別のみ、Instanceは個体単位まで識別",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-003",
+    "category": "dl-applications",
+    "format": "truefalse",
+    "text": "BERT（Bidirectional Encoder Representations from Transformers）は名前付きエンティティ認識（NER）などの自然言語処理タスクへのファインチューニングに利用できる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "BERTは汎用的な言語表現モデルで、上位に分類ヘッドを追加しNER・感情分析・文書分類・質問応答など多様なNLPタスクにファインチューニングできる。これが事前学習＋ファインチューニングパラダイムの代表例。",
+    "syllabus_ref": "ディープラーニングの応用 / 自然言語処理 / BERT",
+    "basis_summary": "BERTはNERなど多様なNLPタスクにファインチューニング可能",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-004",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "テキスト感情分析（Sentiment Analysis）において、「この映画は退屈ではなかった」という文を正しくポジティブと分類するために特に必要な能力はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "否定表現（「ではなかった」）を理解して極性を反転させる能力"
+      },
+      {
+        "id": "b",
+        "text": "文書の長さに比例したスコアを計算する能力"
+      },
+      {
+        "id": "c",
+        "text": "絵文字や記号を認識する能力"
+      },
+      {
+        "id": "d",
+        "text": "話者の声調（抑揚）を解析する能力"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "「退屈ではなかった」という二重否定・否定表現を正確に処理するためには、否定語が直後の感情極性を反転させると理解する必要がある。単純なキーワードマッチングや袋詰め特徴量ではこのような否定表現の処理が困難。",
+    "syllabus_ref": "ディープラーニングの応用 / 自然言語処理 / 感情分析",
+    "basis_summary": "感情分析では否定表現の極性反転処理が重要",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-005",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "固有表現認識（NER）においてBIOタギングを使う場合、「東京大学」という固有表現は最低何個のタグで表されるか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "1個"
+      },
+      {
+        "id": "b",
+        "text": "2個"
+      },
+      {
+        "id": "c",
+        "text": "3個"
+      },
+      {
+        "id": "d",
+        "text": "4個"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "BIOタギングでは固有表現の開始トークンに「B-」タグ、継続トークンに「I-」タグを付ける。「東京大学」を「東京」「大学」の2トークンに分割すると、B-ORG（東京）・I-ORG（大学）の最低2タグが必要。",
+    "syllabus_ref": "ディープラーニングの応用 / 自然言語処理 / NER",
+    "basis_summary": "BIOタグ：B-（開始）・I-（継続）で固有表現をタグ付け",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-006",
+    "category": "dl-applications",
+    "format": "truefalse",
+    "text": "Stable Diffusionに代表される潜在拡散モデル（Latent Diffusion Model）は、ピクセル空間ではなく潜在空間でノイズ除去を行うことで計算コストを削減している。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "LDMはVAEで画像を低次元の潜在空間に圧縮してからノイズ除去（拡散プロセス）を実行し、最後にVAEデコーダで画像に復元する。ピクセル空間で拡散するより計算量・メモリが大幅に削減される。",
+    "syllabus_ref": "ディープラーニングの応用 / 画像生成 / 潜在拡散モデル",
+    "basis_summary": "LDMは潜在空間で拡散してコスト削減",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-007",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "大規模言語モデル（LLM）のハルシネーション（Hallucination）とはどのような現象か。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "モデルが事実に基づかない情報や存在しない参考文献などをもっともらしく生成する現象"
+      },
+      {
+        "id": "b",
+        "text": "モデルが同じ回答を無限に繰り返す繰り返しループの現象"
+      },
+      {
+        "id": "c",
+        "text": "モデルが入力トークン数の上限を超えてメモリエラーを起こす現象"
+      },
+      {
+        "id": "d",
+        "text": "モデルが質問に答えることを拒否し常に免責事項を返す現象"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "ハルシネーションはLLMが存在しない研究・人物・統計などを自信を持って生成する問題。モデルが確率的に「もっともらしい」テキストを生成するため、正確な知識ではなく流暢さが優先されることで発生する。RAGや事実検証が対策として研究されている。",
+    "syllabus_ref": "ディープラーニングの応用 / 大規模言語モデル / ハルシネーション",
+    "basis_summary": "ハルシネーション：LLMが事実無根の情報を自信を持って生成",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-008",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "RLHF（Reinforcement Learning from Human Feedback）がLLMの安全性向上に使われる仕組みとして正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "人間がモデルの出力を評価し、その評価を報酬として強化学習でモデルの出力分布を人間の好みに近づける"
+      },
+      {
+        "id": "b",
+        "text": "人間が有害なプロンプトをラベル付けし、それを訓練から除外することで有害出力を防ぐ"
+      },
+      {
+        "id": "c",
+        "text": "モデルが自動的に複数の回答を生成し、語彙的多様性が最も高いものを選択する"
+      },
+      {
+        "id": "d",
+        "text": "外部の安全性フィルターが出力をリアルタイムに検閲しブロックする"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "RLHFは（1）SFTで基礎モデルを学習、（2）人間比較評価で報酬モデルを学習、（3）PPOなどの強化学習で報酬モデルを最大化するようLLMを更新、という3段階で人間の好みに沿った出力を生成するよう誘導する。InstructGPT・ChatGPT等で使用。",
+    "syllabus_ref": "ディープラーニングの応用 / 大規模言語モデル / RLHF",
+    "basis_summary": "RLHFは人間評価→報酬モデル→PPO更新の3段階",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-009",
+    "category": "dl-applications",
+    "format": "truefalse",
+    "text": "音声認識においてCTC（Connectionist Temporal Classification）損失は、入力音声フレームと出力テキストの長さが異なる場合でもアライメントなしに直接学習できる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "CTCは入力系列と出力系列の長さが異なる場合に、すべての可能なアライメントの確率を総和して損失を計算することで、事前アライメント不要での学習を可能にする。空白（blank）トークンを用いて繰り返し文字を区別する。",
+    "syllabus_ref": "ディープラーニングの応用 / 音声認識 / CTC",
+    "basis_summary": "CTCはアライメントなしで可変長入力/出力を学習",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-010",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "テキスト要約における抽出型（Extractive）と生成型（Abstractive）の違いとして正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "抽出型は元の文書から重要な文・句をそのまま選択し、生成型は内容を理解して新しい文を生成する"
+      },
+      {
+        "id": "b",
+        "text": "抽出型は文章を新たに生成し、生成型は元の文書から文をコピーする"
+      },
+      {
+        "id": "c",
+        "text": "抽出型はニューラルネットワークを使用し、生成型はルールベースの手法を使用する"
+      },
+      {
+        "id": "d",
+        "text": "抽出型は複数文書から要約し、生成型は単一文書のみを扱う"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "抽出型要約は元文書の文・節を重要度スコアで選択してつなぐ手法。生成型要約はSeq2SeqやTransformerで内容を理解し新しい文で表現する。抽出型は忠実性が高く、生成型は流暢で圧縮率が高い。",
+    "syllabus_ref": "ディープラーニングの応用 / 自然言語処理 / テキスト要約",
+    "basis_summary": "抽出型：元文選択、生成型：新文生成という根本的違い",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-011",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "マルチモーダルAIにおいて画像と自然言語テキストを対応付けて学習する代表的な事前学習手法はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "CLIP（Contrastive Language-Image Pre-Training）"
+      },
+      {
+        "id": "b",
+        "text": "BERT（Bidirectional Encoder Representations from Transformers）"
+      },
+      {
+        "id": "c",
+        "text": "GPT（Generative Pre-trained Transformer）"
+      },
+      {
+        "id": "d",
+        "text": "ResNet（Residual Network）"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "CLIPはOpenAIが開発したモデルで、インターネット上の大量の画像とキャプションペアを対照学習（Contrastive Learning）で事前学習する。画像とテキストを共通の埋め込み空間に写像し、ゼロショットの画像分類にも使用できる。",
+    "syllabus_ref": "ディープラーニングの応用 / マルチモーダルAI / CLIP",
+    "basis_summary": "CLIPは画像-テキストペアを対照学習で事前学習",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-012",
+    "category": "dl-applications",
+    "format": "truefalse",
+    "text": "自動運転の認識システムでは、単眼カメラのみで距離計測を行うことが一般的であり、LiDARやRADARは使用されない。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "false",
+    "explanation": "多くの自動運転システムはカメラ、LiDAR（レーザー測距）、RADAR（電波測距）を組み合わせるセンサーフュージョンを採用する。LiDARは正確な3D点群データを提供し、カメラが苦手な暗所や悪天候でも機能するなど相補的に使用される。",
+    "syllabus_ref": "ディープラーニングの応用 / 自動運転 / センサーフュージョン",
+    "basis_summary": "自動運転はカメラ・LiDAR・RADARのセンサーフュージョンが一般的",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-013",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "医療画像診断AIにおいて、モデルの予測を医師が信頼するために重要な要件として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "モデルの判断根拠を説明できる解釈可能性（Explainability）と、多様なデータセットでの外部検証"
+      },
+      {
+        "id": "b",
+        "text": "精度が99%以上でなければ診断支援には利用できないため、精度だけを最大化する"
+      },
+      {
+        "id": "c",
+        "text": "ブラックボックスモデルでも高精度なら医師の確認なしに自動診断できる"
+      },
+      {
+        "id": "d",
+        "text": "単一病院のデータのみで学習し、その病院専用に最適化する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "医療AIでは高精度だけでなく、Grad-CAMなどで根拠を視覚化できる解釈可能性と、多施設・多様な患者データでの外部検証が医師の信頼確保に不可欠。ブラックボックスモデルの自動診断は規制・倫理・安全面から問題がある。",
+    "syllabus_ref": "ディープラーニングの応用 / 医療AI / 解釈可能性",
+    "basis_summary": "医療AIは解釈可能性と外部検証が信頼の要件",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-014",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "協調フィルタリング（Collaborative Filtering）における「コールドスタート問題」とはどのような問題か。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "新規ユーザーや新規アイテムに対して、過去の行動データがなくレコメンデーションができない問題"
+      },
+      {
+        "id": "b",
+        "text": "データ量が増えすぎてリアルタイムにレコメンデーションを計算できない問題"
+      },
+      {
+        "id": "c",
+        "text": "人気アイテムだけが推薦されて多様性が低下するフィルターバブル問題"
+      },
+      {
+        "id": "d",
+        "text": "ユーザーの嗜好が時間とともに変化してモデルが古くなる概念ドリフト問題"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "協調フィルタリングはユーザーの過去の行動（評価・クリックなど）をもとに推薦するため、新規ユーザーや新規アイテムには行動データがなく推薦精度が低い「コールドスタート問題」が発生する。コンテンツベースフィルタリングとのハイブリッドが対策の一つ。",
+    "syllabus_ref": "ディープラーニングの応用 / 推薦システム / コールドスタート問題",
+    "basis_summary": "コールドスタート：新規ユーザー/アイテムは行動データ不足で推薦困難",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-015",
+    "category": "dl-applications",
+    "format": "truefalse",
+    "text": "製造業の品質検査においてオートエンコーダを用いた異常検知では、正常サンプルのみで学習し、再構成誤差が大きいサンプルを異常と判定する手法が使われる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "異常検知用オートエンコーダは正常サンプルのみで学習し、入力を圧縮後に復元できる表現を習得する。正常データは再構成誤差が小さいが、異常データは正常の特徴と異なるため再構成誤差が大きくなり異常と判定できる。教師なし学習の一手法。",
+    "syllabus_ref": "ディープラーニングの応用 / 異常検知 / オートエンコーダ",
+    "basis_summary": "AEの異常検知：正常データのみで学習し再構成誤差で判定",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-016",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "Pose Estimation（姿勢推定）の出力として最も一般的なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "人体の各関節（肩・肘・膝など）の座標またはヒートマップ"
+      },
+      {
+        "id": "b",
+        "text": "人物のバウンディングボックスとクラスIDのリスト"
+      },
+      {
+        "id": "c",
+        "text": "人物の動作名（歩行・走行・座位など）のカテゴリラベル"
+      },
+      {
+        "id": "d",
+        "text": "人物の3D体積モデルのポリゴンメッシュ"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "姿勢推定の主な出力は各関節のキーポイント座標またはヒートマップ（各位置に関節がある確率）。2D姿勢推定ではOpenPoseやHRNetが代表的。これを利用してスポーツ分析・医療リハビリ・AR/VRなどに応用される。",
+    "syllabus_ref": "ディープラーニングの応用 / 画像認識 / 姿勢推定",
+    "basis_summary": "姿勢推定：関節キーポイント座標/ヒートマップを出力",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-017",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "ニューラル機械翻訳において、アテンション機構を加えたSeq2Seqが従来のRNNエンコーダ・デコーダより長い文の翻訳品質が高い主な理由はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "デコーダが翻訳の各ステップで入力文の全位置の文脈を直接参照できるため"
+      },
+      {
+        "id": "b",
+        "text": "RNNより多くの層を積み重ねることができるため"
+      },
+      {
+        "id": "c",
+        "text": "アテンションがエンコーダ不要にして計算コストを下げるため"
+      },
+      {
+        "id": "d",
+        "text": "出力トークンを並列に生成できるため"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "アテンション機構によりデコーダは各翻訳ステップで入力系列の全時刻の隠れ状態に選択的に重みを置いて参照できる。長い文でもエンコーダの最終状態1つに情報を圧縮するボトルネックがなくなり、翻訳品質が向上する。",
+    "syllabus_ref": "ディープラーニングの応用 / 機械翻訳 / Attention Seq2Seq",
+    "basis_summary": "アテンションで入力全位置を参照→長文翻訳のボトルネック解消",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-018",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "ディープフェイク（Deepfake）動画の検出技術として研究されているアプローチとして最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "瞬き・頬の微細な血流変化・顔の幾何学的不整合などの生体信号や視覚的アーティファクトを学習したモデルで判定する"
+      },
+      {
+        "id": "b",
+        "text": "動画の解像度を測定し、4K未満の映像を自動的に偽物と判定する"
+      },
+      {
+        "id": "c",
+        "text": "動画のファイルサイズが平均より大きい場合に合成映像と判定する"
+      },
+      {
+        "id": "d",
+        "text": "音声と映像のビットレート差が一定閾値を超えた場合に偽物と判定する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "ディープフェイク検出は瞬きパターンの不自然さ・顔の光源不整合・rPPG（血流の色変化）・GAN生成アーティファクト（周波数ドメイン異常）などを学習した判別モデルを用いる。ただしGANの進化とのいたちごっこが続いている。",
+    "syllabus_ref": "ディープラーニングの応用 / ディープフェイク検出",
+    "basis_summary": "ディープフェイク検出：生体信号・幾何学的不整合を学習",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-019",
+    "category": "dl-applications",
+    "format": "truefalse",
+    "text": "SSD（Single Shot MultiBox Detector）は、複数スケールの特徴マップから物体の検出を行うためYOLOに比べて小さな物体の検出が得意とされる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "SSDは異なる解像度の複数の特徴マップ（浅い層は細かい空間情報・深い層はより大きな受容野）から多スケールで予測するため、小さな物体の検出においてYOLOv1より優れているとされる。ただしYOLOの後続バージョンも多スケール検出を採用している。",
+    "syllabus_ref": "ディープラーニングの応用 / 画像認識 / SSD",
+    "basis_summary": "SSDは多スケール特徴マップで小物体検出に強い",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dla-020",
+    "category": "dl-applications",
+    "format": "single",
+    "text": "スポーツ映像解析においてAIが活用されている具体例として適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "選手の姿勢推定と動作追跡から球速・フォーム改善提案・戦術分析を行う"
+      },
+      {
+        "id": "b",
+        "text": "試合の結果を100%の精度で事前に予測してスコアを公式記録とする"
+      },
+      {
+        "id": "c",
+        "text": "選手の睡眠データのみを分析してパフォーマンスを完全に自動評価する"
+      },
+      {
+        "id": "d",
+        "text": "AIが審判員として全判定を行い人間の審判員を完全に置き換える"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "スポーツ映像解析ではポーズ推定・物体追跡・行動認識を組み合わせ、球速・軌道分析・選手フォームの改善提案・チームの戦術パターン抽出などに活用されている。試合結果の事前確定や審判の完全置き換えは現実的でない。",
+    "syllabus_ref": "ディープラーニングの応用 / スポーツ分析",
+    "basis_summary": "スポーツAI：姿勢推定・動作追跡でフォーム改善・戦術分析",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-001",
+    "category": "ai-development",
+    "format": "single",
+    "text": "機械学習モデルが本番環境にデプロイ後、時間経過によって精度が低下する現象を何と呼ぶか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "モデルドリフト（Model Drift）"
+      },
+      {
+        "id": "b",
+        "text": "過学習（Overfitting）"
+      },
+      {
+        "id": "c",
+        "text": "正則化崩壊（Regularization Collapse）"
+      },
+      {
+        "id": "d",
+        "text": "転移エラー（Transfer Error）"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "本番データの統計的性質が訓練時と乖離していくことでモデルの精度が低下する現象をモデルドリフト（または概念ドリフト）と呼ぶ。定期的な再学習やデータ分布のモニタリングが対策として重要。",
+    "syllabus_ref": "AI開発 / モデル運用 / モデルドリフト",
+    "basis_summary": "モデルドリフト：本番データ分布の変化による精度低下",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-002",
+    "category": "ai-development",
+    "format": "single",
+    "text": "あるモデルがテストデータ100件を予測した結果、陽性予測100件中真陽性80件、陰性予測0件だった。適合率（Precision）の値として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0.80"
+      },
+      {
+        "id": "b",
+        "text": "0.67"
+      },
+      {
+        "id": "c",
+        "text": "1.00"
+      },
+      {
+        "id": "d",
+        "text": "0.40"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "適合率（Precision）= TP / (TP + FP) = 80 / (80 + 20) = 80 / 100 = 0.80。予測で陽性とした中で実際に陽性だった割合を示す。再現率はTP/(TP+FN)=80/120≈0.67であり混同しやすいため注意。",
+    "syllabus_ref": "AI開発 / モデル評価 / Precision",
+    "basis_summary": "Precision=TP/(TP+FP)=80/100=0.80",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-003",
+    "category": "ai-development",
+    "format": "single",
+    "text": "Q-dev-002と同じ設定で、テストデータに実際の陽性が120件あったとする（陽性予測100件中真陽性80件、残り20件は偽陽性、見逃した40件が偽陰性）。再現率（Recall）の値として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "0.80"
+      },
+      {
+        "id": "b",
+        "text": "0.67"
+      },
+      {
+        "id": "c",
+        "text": "1.00"
+      },
+      {
+        "id": "d",
+        "text": "0.50"
+      }
+    ],
+    "correct_choice_id": "b",
+    "explanation": "再現率（Recall）= TP / (TP + FN) = 80 / (80 + 40) = 80 / 120 ≈ 0.667。実際の陽性のうちどれだけ検出できたかを示す。Precision（0.80）と混同しやすい指標。",
+    "syllabus_ref": "AI開発 / モデル評価 / Recall",
+    "basis_summary": "Recall=TP/(TP+FN)=80/120≈0.67",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-004",
+    "category": "ai-development",
+    "format": "single",
+    "text": "ROC曲線においてAUC（Area Under the Curve）が0.5の場合、モデルの性能について何が言えるか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "モデルはランダム分類と同等の識別能力しか持っていない"
+      },
+      {
+        "id": "b",
+        "text": "モデルは完全な精度で分類できている"
+      },
+      {
+        "id": "c",
+        "text": "モデルは完全に誤った分類をしており逆転させれば完璧になる"
+      },
+      {
+        "id": "d",
+        "text": "モデルが未学習（アンダーフィット）であることを示す"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "AUC=0.5はROC曲線が対角線上に乗ることを意味し、ランダムな二値分類（コインを投げて判断する）と同等の識別能力しかないことを示す。AUC=1が完全分類、AUC<0.5はランダムより悪い（判定を反転すれば改善できる）。",
+    "syllabus_ref": "AI開発 / モデル評価 / AUC-ROC",
+    "basis_summary": "AUC=0.5はランダム分類と同等（識別能力なし）",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-005",
+    "category": "ai-development",
+    "format": "truefalse",
+    "text": "クラス不均衡データセットでは、全体の正解率（Accuracy）がモデル性能の主要指標として最も適切である。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "false",
+    "explanation": "クラス不均衡データ（例：陽性1%・陰性99%）では、常に陰性と予測するだけでAccuracy99%が得られてしまい、有用なモデルかどうかを判断できない。Precision・Recall・F1スコア・MCC（マシューズ相関係数）など不均衡に対応した指標を用いるべき。",
+    "syllabus_ref": "AI開発 / モデル評価 / クラス不均衡",
+    "basis_summary": "不均衡データではAccuracyは不適切、F1等を使う",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-006",
+    "category": "ai-development",
+    "format": "single",
+    "text": "SMOTE（Synthetic Minority Over-sampling Technique）がクラス不均衡問題に対処する仕組みとして正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "少数クラスのサンプルをk-NN補間で新たに合成することで少数クラスのサンプル数を増やす"
+      },
+      {
+        "id": "b",
+        "text": "多数クラスのサンプルをランダムに削除してクラス数のバランスを取る"
+      },
+      {
+        "id": "c",
+        "text": "損失関数に少数クラスへの重みを加えて学習バイアスを補正する"
+      },
+      {
+        "id": "d",
+        "text": "少数クラスのサンプルをそのままコピーして複製し水増しする"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "SMOTEは少数クラスのサンプルとそのk-NN（近傍点）の間を線形補間して新たな合成サンプルを生成するオーバーサンプリング手法。単純コピー（dの選択肢）と異なり多様性のある新サンプルを生成できる。",
+    "syllabus_ref": "AI開発 / データ処理 / SMOTE",
+    "basis_summary": "SMOTEは少数クラスのk-NN補間で合成サンプル生成",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-007",
+    "category": "ai-development",
+    "format": "single",
+    "text": "フィーチャーストア（Feature Store）が機械学習パイプラインで果たす役割として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "訓練・推論で共有できるよう特徴量を計算・管理・配信する共有リポジトリとして機能する"
+      },
+      {
+        "id": "b",
+        "text": "モデルのハイパーパラメータをチューニングして最適化する自動ツールとして機能する"
+      },
+      {
+        "id": "c",
+        "text": "学習データのアノテーション作業を管理する人間向けワークフローツールとして機能する"
+      },
+      {
+        "id": "d",
+        "text": "モデルをコンテナ化してKubernetesにデプロイするCI/CDパイプラインとして機能する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "フィーチャーストアは特徴量を一元管理し訓練・推論の両方で同一の特徴量を共有できる基盤。特徴量の二重実装（訓練と推論で計算ロジックが異なるトレーニング・サービング乖離）を防ぎ、チーム間での特徴量再利用を促進する。",
+    "syllabus_ref": "AI開発 / MLOps / フィーチャーストア",
+    "basis_summary": "フィーチャーストア：特徴量の一元管理と訓練/推論の共有",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-008",
+    "category": "ai-development",
+    "format": "single",
+    "text": "カナリアリリースとブルーグリーンデプロイメントの違いとして正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "カナリアは新バージョンに一部のトラフィックを段階的に移行し、ブルーグリーンは旧環境と新環境を並走させて一括切り替えを行う"
+      },
+      {
+        "id": "b",
+        "text": "カナリアはデータベースのみを更新し、ブルーグリーンはアプリケーションのみを更新する"
+      },
+      {
+        "id": "c",
+        "text": "カナリアは本番環境、ブルーグリーンはステージング環境でテストを実施する"
+      },
+      {
+        "id": "d",
+        "text": "両者に違いはなく、同じ概念の異なる呼び方である"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "カナリアリリースはトラフィックの一部（例：5%）を新バージョンに流して段階的に移行し問題を早期検知する。ブルーグリーンは旧（Blue）と新（Green）の完全な2環境を用意し、問題があればルーティングを即座に旧環境へ切り戻せる。",
+    "syllabus_ref": "AI開発 / MLOps / デプロイ戦略",
+    "basis_summary": "カナリア：段階的トラフィック移行、ブルーグリーン：環境並走→一括切替",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-009",
+    "category": "ai-development",
+    "format": "single",
+    "text": "SHAP（SHapley Additive exPlanations）値が機械学習モデルの解釈可能性に使われる仕組みとして最も適切な説明はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ゲーム理論のシャープレイ値に基づいて各特徴量が予測への貢献度を公平に分配する"
+      },
+      {
+        "id": "b",
+        "text": "ランダムな入力を与えてモデルの感度を測定するモンテカルロシミュレーション手法である"
+      },
+      {
+        "id": "c",
+        "text": "決定木の各分岐における情報利得を集計して重要度を算出する"
+      },
+      {
+        "id": "d",
+        "text": "ニューラルネットワークの各層の活性化をヒートマップで可視化するGrad-CAMと同一の手法である"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "SHAPはゲーム理論のシャープレイ値を機械学習に応用し、各特徴量を「プレイヤー」として予測値への貢献度を公平に分配する。グローバル（全体）・ローカル（個別予測）の両面での解釈が可能で、XGBoost・ニューラルネット等に適用できる。",
+    "syllabus_ref": "AI開発 / 説明可能AI / SHAP",
+    "basis_summary": "SHAP：シャープレイ値で特徴量貢献度を公平分配",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-010",
+    "category": "ai-development",
+    "format": "truefalse",
+    "text": "LIME（Local Interpretable Model-agnostic Explanations）は、予測対象のサンプル近傍に局所的な解釈可能モデルをフィットさせることで個別予測の根拠を説明する。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "LIMEは説明したいサンプルの近傍に摂動サンプルを生成し、元のモデルでその予測を得る。そのデータで局所的に解釈可能な線形モデルをフィットさせ、各特徴量の局所的な寄与を説明する。モデル非依存（model-agnostic）で様々なモデルに適用可能。",
+    "syllabus_ref": "AI開発 / 説明可能AI / LIME",
+    "basis_summary": "LIMEは近傍の局所線形モデルで個別予測を説明",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-011",
+    "category": "ai-development",
+    "format": "single",
+    "text": "知識蒸留（Knowledge Distillation）において、教師モデルからどのような情報を学ぶことが蒸留の効果を高めるか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ハードラベル（正解クラスのみ）ではなくソフトラベル（確率分布）を用いて誤クラスへの確率も学習する"
+      },
+      {
+        "id": "b",
+        "text": "教師モデルの全パラメータをそのまま生徒モデルにコピーする"
+      },
+      {
+        "id": "c",
+        "text": "教師モデルの訓練データのみを生徒モデルに転移する"
+      },
+      {
+        "id": "d",
+        "text": "教師モデルのレイヤーを1層ずつ順番にファインチューニングする"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "知識蒸留では教師モデルのソフト予測（クラス確率分布）を学習することがポイント。例えば「猫」の画像で猫:90%、トラ:8%、犬:2%という分布は「猫はトラに似ている」という暗黙知を含み、これを生徒モデルが学習することで汎化性能が向上する。",
+    "syllabus_ref": "AI開発 / モデル圧縮 / 知識蒸留",
+    "basis_summary": "知識蒸留はソフトラベルの確率分布から暗黙知を転移",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-012",
+    "category": "ai-development",
+    "format": "single",
+    "text": "量子化（Quantization）によってモデルを軽量化する仕組みとして正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "モデルの重みやアクティベーションをFP32などの高精度から INT8などの低ビット精度に変換してメモリと計算量を削減する"
+      },
+      {
+        "id": "b",
+        "text": "モデルの重みの絶対値が小さい要素をゼロに設定して疎行列にする"
+      },
+      {
+        "id": "c",
+        "text": "複数のモデルを1つにまとめてアンサンブル推論のオーバーヘッドを削減する"
+      },
+      {
+        "id": "d",
+        "text": "ニューラルネットワークの層数を自動的に削減する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "量子化はモデルのパラメータを32ビット浮動小数点（FP32）から8ビット整数（INT8）や4ビット（INT4）などの低精度に変換する。メモリ使用量・帯域幅・推論速度が改善される。精度の微小な低下は量子化アウェアトレーニングで緩和できる。",
+    "syllabus_ref": "AI開発 / モデル圧縮 / 量子化",
+    "basis_summary": "量子化：FP32→INT8などへ変換してメモリ・計算を削減",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-013",
+    "category": "ai-development",
+    "format": "truefalse",
+    "text": "プルーニング（Pruning）では、モデルの重みのうち小さな絶対値を持つパラメータをゼロにして疎なモデルを作成し、推論コストを削減できる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "マグニチュードプルーニングでは絶対値が小さい重みをゼロにマスクする。スパース行列演算をサポートするハードウェア（NVIDIAのSparse Tensorなど）では推論速度が向上する。プルーニング後にファインチューニングして精度を回復させることが多い。",
+    "syllabus_ref": "AI開発 / モデル圧縮 / プルーニング",
+    "basis_summary": "プルーニング：小さな重みをゼロ化してスパースモデルを生成",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-014",
+    "category": "ai-development",
+    "format": "single",
+    "text": "ニューラルアーキテクチャサーチ（NAS）が解決しようとする問題として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "人間が手動で設計していたネットワーク構造の探索を自動化・効率化する"
+      },
+      {
+        "id": "b",
+        "text": "学習率やバッチサイズなどのハイパーパラメータを自動調整する"
+      },
+      {
+        "id": "c",
+        "text": "訓練データのラベル付けを自動化する"
+      },
+      {
+        "id": "d",
+        "text": "モデルのデプロイ先のクラウドサービスを自動選択する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "NASは層の種類・数・接続方法などのアーキテクチャ設計を自動探索する技術。強化学習・進化的アルゴリズム・微分可能NAS（DARTS）などのアプローチがある。MobileNetV3やEfficientNetの設計にも使われた。",
+    "syllabus_ref": "AI開発 / AutoML / NAS",
+    "basis_summary": "NASはネットワーク構造の自動探索・最適化",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-015",
+    "category": "ai-development",
+    "format": "single",
+    "text": "A/Bテストで機械学習モデルの効果を検証する際、統計的有意性を確認するために必要な要素として最も重要なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "事前に検出力とサンプルサイズを計算し、十分な観測数を確保してからp値を評価する"
+      },
+      {
+        "id": "b",
+        "text": "モデルAの精度がモデルBより1%でも高ければ即座にA/Bテストを終了する"
+      },
+      {
+        "id": "c",
+        "text": "p値が0.05未満になった瞬間にテストを打ち切って結果を確定する"
+      },
+      {
+        "id": "d",
+        "text": "テスト期間中に何度でも中間結果を確認し、有意になった時点で終了する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "A/Bテストは事前に効果量・有意水準・検出力（1-β）を設定してサンプルサイズを計算し、必要な観測数を集めてから検定を行う必要がある。中間確認で有意になったタイミングで打ち切ると第一種過誤（偽陽性）が増加するPeeking問題が発生する。",
+    "syllabus_ref": "AI開発 / 実験設計 / A/Bテスト",
+    "basis_summary": "A/Bテストは事前のサンプルサイズ計算が必須",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-016",
+    "category": "ai-development",
+    "format": "truefalse",
+    "text": "ETL（Extract, Transform, Load）パイプラインにおけるTransformステップでは、データのクレンジング・正規化・特徴量エンジニアリングなどのデータ変換処理を行う。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "ETLのTransformステップは生データを分析・学習に使えるよう加工する工程で、欠損値処理・型変換・正規化・スケーリング・特徴量生成・結合などを行う。Extract（取得）とLoad（格納）を繋ぐ核心的な変換工程。",
+    "syllabus_ref": "AI開発 / データエンジニアリング / ETL",
+    "basis_summary": "ETL Transformはクレンジング・正規化・特徴量エンジニアリングを担う",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-017",
+    "category": "ai-development",
+    "format": "single",
+    "text": "データアノテーション品質の指標として使われるコーエンのカッパ係数（Cohen's Kappa）が測定するものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "偶然一致を除いた複数アノテーター間の実質的な合意度"
+      },
+      {
+        "id": "b",
+        "text": "アノテーション作業にかかった平均時間"
+      },
+      {
+        "id": "c",
+        "text": "アノテーターが正解ラベルと一致した割合（単純な一致率）"
+      },
+      {
+        "id": "d",
+        "text": "アノテーションデータセットのクラス分布の偏り度"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "コーエンのカッパ係数はκ=(Po-Pe)/(1-Pe)で計算され、偶然に起こりうる一致確率Peを除いた実質的な一致度を0〜1で表す。0.6以上で実質的な一致、0.8以上で強い一致とされる。アノテーション品質の標準的な評価指標。",
+    "syllabus_ref": "AI開発 / データ品質 / アノテーション評価",
+    "basis_summary": "コーエンのカッパ：偶然一致を除いたアノテーター間合意度",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-018",
+    "category": "ai-development",
+    "format": "single",
+    "text": "機械学習における「バイアス・バリアンストレードオフ」の説明として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "モデルの複雑さを増やすとバイアスは減少しバリアンスは増加する傾向があり、最適な複雑さのバランスが必要"
+      },
+      {
+        "id": "b",
+        "text": "バイアスとバリアンスは常に同時に増減するため、どちらか一方のみを最小化すればよい"
+      },
+      {
+        "id": "c",
+        "text": "バリアンスを減らすにはデータを削減し、バイアスを減らすには学習率を増加させる"
+      },
+      {
+        "id": "d",
+        "text": "正則化を強くするとバイアスとバリアンスの両方が同時に減少する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "シンプルなモデルは高バイアス（アンダーフィット）・低バリアンス。複雑なモデルは低バイアス・高バリアンス（過学習しやすい）。総誤差=バイアス²+バリアンス+ノイズであり、最適なモデルは両者のトレードオフのバランス点にある。",
+    "syllabus_ref": "AI開発 / モデル評価 / バイアス・バリアンストレードオフ",
+    "basis_summary": "複雑さ増加：バイアス減少・バリアンス増加のトレードオフ",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-019",
+    "category": "ai-development",
+    "format": "single",
+    "text": "連続学習（Continual Learning）において「破滅的忘却（Catastrophic Forgetting）」と呼ばれる問題はどのような現象か。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "新しいタスクを学習すると以前のタスクで学習した知識が急速に失われる現象"
+      },
+      {
+        "id": "b",
+        "text": "学習データが大きすぎてメモリ不足でモデルが崩壊する現象"
+      },
+      {
+        "id": "c",
+        "text": "モデルが新しいタスクを学習できずに損失が増加し続ける現象"
+      },
+      {
+        "id": "d",
+        "text": "同一タスクを繰り返し学習することで過学習が急激に進む現象"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "破滅的忘却はニューラルネットワークが新しいタスクに合わせて重みを更新すると以前のタスクの性能が大幅に劣化する問題。Elastic Weight Consolidation（EWC）・Progressive Neural Networks・リプレイバッファなどの連続学習手法で緩和する。",
+    "syllabus_ref": "AI開発 / 連続学習 / 破滅的忘却",
+    "basis_summary": "破滅的忘却：新タスク学習で旧タスクの知識が失われる",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-dev-020",
+    "category": "ai-development",
+    "format": "truefalse",
+    "text": "フィーチャーエンジニアリング（特徴量エンジニアリング）は深層学習の普及後も表形式データなどの問題では依然として有効な手法である。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "深層学習は画像・音声・テキストでは自動的に特徴を抽出できるが、表形式データ（タブラーデータ）では人間が業務知識を使って特徴量を設計することがGBDT（XGBoostなど）の性能向上に特に有効。Kaggleの表形式コンペでも特徴量エンジニアリングが重要。",
+    "syllabus_ref": "AI開発 / データ処理 / 特徴量エンジニアリング",
+    "basis_summary": "表形式データでは特徴量エンジニアリングが深層学習時代も有効",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-001",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "日本の個人情報保護法における「匿名加工情報」の説明として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "特定の個人を識別することができないよう個人情報を加工し、かつその個人情報を復元できないようにした情報"
+      },
+      {
+        "id": "b",
+        "text": "個人情報から氏名のみを削除し仮の識別子に置き換えた情報"
+      },
+      {
+        "id": "c",
+        "text": "統計処理によって集計された個人情報全般を指す"
+      },
+      {
+        "id": "d",
+        "text": "本人の同意を得て公開された個人情報"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "匿名加工情報は個人情報を復元不可能な形に加工した情報で、本人同意なく第三者提供が可能。一方「仮名加工情報」は識別子を仮名に置き換えるが復元可能で、内部利用目的での活用が想定されている。",
+    "syllabus_ref": "法律・倫理 / 個人情報保護法 / 匿名加工情報",
+    "basis_summary": "匿名加工情報：復元不可能な加工で第三者提供可",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-002",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "GDPRにおける「忘れられる権利（消去権）」として正しい説明はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "データ主体が自己の個人データの消去を事業者に請求できる権利"
+      },
+      {
+        "id": "b",
+        "text": "企業が不要になったデータを自己判断で削除できる権利"
+      },
+      {
+        "id": "c",
+        "text": "AIが学習データの中から特定データを自動的に忘れる技術"
+      },
+      {
+        "id": "d",
+        "text": "訴訟等で不利になる記録を裁判所に削除請求できる権利"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "GDPRの忘れられる権利（Article 17）はデータ主体が事業者に対して自分の個人データの消去を要求できる権利。同意の撤回・収集目的の達成・不法な処理などを理由に請求でき、事業者は原則として消去義務を負う。",
+    "syllabus_ref": "法律・倫理 / GDPR / 忘れられる権利",
+    "basis_summary": "GDPRのデータ主体は個人データの消去請求権を持つ",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-003",
+    "category": "law-ethics",
+    "format": "truefalse",
+    "text": "GDPRは欧州経済領域（EEA）に拠点を持たない日本企業がEU居住者の個人データを処理する場合にも適用される場合がある。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "GDPRは域外適用規定（Article 3(2)）を持ち、EEA外に拠点を持つ企業でもEU居住者向けに商品・サービスを提供したり行動を監視したりする場合に適用される。日本企業もEU向けECサイト運営などで対象になりうる。",
+    "syllabus_ref": "法律・倫理 / GDPR / 域外適用",
+    "basis_summary": "GDPRはEU居住者データを処理する日本企業にも適用されうる",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-004",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "EU AI法（AI Act）のリスク分類において「許容できないリスク（Unacceptable Risk）」として禁止されるAIの例として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "公共空間でのリアルタイム生体認証（一部例外を除く）および社会的スコアリングシステム"
+      },
+      {
+        "id": "b",
+        "text": "採用選考の書類スクリーニングに使うAIツール"
+      },
+      {
+        "id": "c",
+        "text": "医療診断支援AIシステム"
+      },
+      {
+        "id": "d",
+        "text": "スパムフィルタリングAI"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "EU AI法はAIを許容不可（禁止）・高リスク・限定リスク・最小リスクの4段階に分類する。公共空間でのリアルタイム遠隔生体認証（警察活動など一部例外）や市民の社会的スコアリングは「許容できないリスク」として原則禁止される。",
+    "syllabus_ref": "法律・倫理 / EU AI法 / リスク分類",
+    "basis_summary": "EU AI法：公共空間のリアルタイム生体認証と社会的スコアリングは禁止",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-005",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "OECD AI原則（2019年）に含まれる原則として誤っているものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "人間中心性（Human-centred values）"
+      },
+      {
+        "id": "b",
+        "text": "透明性と説明可能性（Transparency and explainability）"
+      },
+      {
+        "id": "c",
+        "text": "AIの国際的な軍事利用の促進"
+      },
+      {
+        "id": "d",
+        "text": "セキュリティ・安全性（Security and safety）"
+      }
+    ],
+    "correct_choice_id": "c",
+    "explanation": "OECD AI原則（2019）は（1）包摂的成長・持続可能な発展（2）人権・民主主義の価値（3）透明性・説明可能性（4）堅牢性・安全性・セキュリティ（5）アカウンタビリティの5原則からなる。軍事利用の促進は含まれない。",
+    "syllabus_ref": "法律・倫理 / OECD AI原則",
+    "basis_summary": "OECD AI原則に軍事利用促進は含まれない",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-006",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "AIシステムのアルゴリズムバイアスの事例として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "採用AIが特定の大学名・性別に相関したパターンを学習し、特定属性の候補者を系統的に低評価する"
+      },
+      {
+        "id": "b",
+        "text": "AIの推論速度が基準値より低下する"
+      },
+      {
+        "id": "c",
+        "text": "AIが学習データをメモリに保存できずエラーが発生する"
+      },
+      {
+        "id": "d",
+        "text": "AIが同じ入力に対して毎回異なる予測を返す（非決定的動作）"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "アルゴリズムバイアスは学習データや設計に含まれる偏りがモデルの予測に差別的パターンとして現れる問題。特定の人種・性別・大学などで有利/不利な扱いが生じる。Amazonの採用AI廃止事例（女性候補を低評価）などが有名な実例。",
+    "syllabus_ref": "法律・倫理 / アルゴリズムバイアス",
+    "basis_summary": "アルゴリズムバイアス：訓練データの偏りが差別的予測に転化",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-007",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "公平性の概念における「個人的公平性（Individual Fairness）」と「集団的公平性（Group Fairness）」の違いとして正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "個人的公平性は類似した個人を類似して扱うことを要求し、集団的公平性は保護属性グループ間で統計的に均等な扱いを要求する"
+      },
+      {
+        "id": "b",
+        "text": "個人的公平性は1人だけに適用され、集団的公平性はグループ全体にのみ適用される"
+      },
+      {
+        "id": "c",
+        "text": "個人的公平性と集団的公平性は数学的に同値であり、一方が満たされれば他方も自動的に満たされる"
+      },
+      {
+        "id": "d",
+        "text": "個人的公平性はシステム設計者に、集団的公平性は法律に義務が課される"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "個人的公平性は「類似した個人は類似した扱いを受けるべき」という原則。集団的公平性は「性別・人種などの保護属性グループ間で予測率・誤り率などが等しくなるべき」という原則。両者は必ずしも同時に満たせない（fairness impossibility theorem）。",
+    "syllabus_ref": "法律・倫理 / AI公平性 / 公平性定義",
+    "basis_summary": "個人的公平性=類似者を類似対応、集団的公平性=グループ統計の均等",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-008",
+    "category": "law-ethics",
+    "format": "truefalse",
+    "text": "日本の著作権法では、2019年の改正により機械学習のための学習データ利用（情報解析目的）は著作権者の許諾なしに行うことができる場合がある。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "日本著作権法第30条の4（2019年改正で拡充）は情報解析目的の著作物利用を著作権者の許諾なしに可能にしている（享受目的でない利用）。ただし技術的保護手段の回避や不正取得データへの適用は除外される。",
+    "syllabus_ref": "法律・倫理 / 著作権法 / 情報解析目的利用",
+    "basis_summary": "日本著作権法30条の4：情報解析目的の利用は許諾不要",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-009",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "プライバシー・バイ・デザイン（Privacy by Design）の原則として誤っているものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "事後的な修正ではなく、設計段階からプライバシーを組み込む"
+      },
+      {
+        "id": "b",
+        "text": "プライバシーをデフォルト設定とする"
+      },
+      {
+        "id": "c",
+        "text": "プライバシーとセキュリティはトレードオフであり、どちらかを選ぶ"
+      },
+      {
+        "id": "d",
+        "text": "エンドツーエンドのセキュリティを確保する"
+      }
+    ],
+    "correct_choice_id": "c",
+    "explanation": "プライバシー・バイ・デザインの7原則にはプライバシーとセキュリティは相反しないという「正和（Positive-Sum）」の考え方が含まれ、両者を同時に実現できるとする。「どちらかを選ぶ」という二項対立的な考え方は誤り。",
+    "syllabus_ref": "法律・倫理 / プライバシー・バイ・デザイン",
+    "basis_summary": "PbD：プライバシーとセキュリティは正和であり両立できる",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-010",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "差分プライバシー（Differential Privacy）の目的として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "統計的クエリへの応答に確率的ノイズを加えることで、個人データの存在有無を特定されにくくするプライバシー保護手法"
+      },
+      {
+        "id": "b",
+        "text": "データを暗号化して保存し、鍵なしでは解読できないようにする手法"
+      },
+      {
+        "id": "c",
+        "text": "ユーザーの行動ログを匿名化IDに変換して追跡を防ぐ手法"
+      },
+      {
+        "id": "d",
+        "text": "AIモデルの学習を分散環境で行い、生データを中央サーバーに送らない手法"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "差分プライバシーは数学的に定義されたプライバシー保証で、クエリ結果にノイズを加えることでデータセットに特定個人が含まれるかどうかを統計的に識別できないようにする。Appleの使用統計収集やGoogleのRAPPOR（ランダム化集計・プライバシー保護オーダード応答）などに採用。",
+    "syllabus_ref": "法律・倫理 / プライバシー技術 / 差分プライバシー",
+    "basis_summary": "差分プライバシー：確率的ノイズで個人の存在を識別困難に",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-011",
+    "category": "law-ethics",
+    "format": "truefalse",
+    "text": "ディープフェイクによる非合意の合成ポルノグラフィーや政治家の虚偽映像の作成・流布は、多くの国・地域で法的規制の対象となりつつある。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "ディープフェイクは名誉毀損・詐欺・選挙干渉・ポルノグラフィーなど悪用リスクが高く、米国・英国・EU・日本などで規制の動きが進んでいる。日本では2023年に改正プロバイダ責任制限法でディープフェイクポルノへの対応が強化された。",
+    "syllabus_ref": "法律・倫理 / AI悪用 / ディープフェイク規制",
+    "basis_summary": "ディープフェイクは多くの国で法的規制の対象",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-012",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "「AIウォッシング（AI Washing）」とはどのような問題を指すか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "実際にはAIを使っていない、または機能が誇張されているにもかかわらずAI活用を主張するマーケティング上の欺瞞"
+      },
+      {
+        "id": "b",
+        "text": "AIモデルの訓練データを不法に洗浄（削除）してプライバシーを侵害する行為"
+      },
+      {
+        "id": "c",
+        "text": "AIが誤った情報をもっともらしく生成するハルシネーションの問題"
+      },
+      {
+        "id": "d",
+        "text": "AI企業が環境への影響を過小評価するグリーンウォッシングの特殊事例"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "AIウォッシングはAI機能を誇大宣伝したり、実際にはルールベースシステムや人力作業なのに「AI」と称する欺瞞的なマーケティング行為。投資家・顧客への誤解を招くため米SEC等の規制当局が警戒している。グリーンウォッシングのAI版と言える。",
+    "syllabus_ref": "法律・倫理 / AI倫理 / AIウォッシング",
+    "basis_summary": "AIウォッシング：AI機能の誇大宣伝・虚偽主張",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-013",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "アシモフの「ロボット工学三原則」のうち最優先とされる原則はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "ロボットは人間に危害を加えてはならず、また危害が加えられるのを傍観してはならない"
+      },
+      {
+        "id": "b",
+        "text": "ロボットは命令に従わなければならない"
+      },
+      {
+        "id": "c",
+        "text": "ロボットは自己を守らなければならない"
+      },
+      {
+        "id": "d",
+        "text": "ロボットは常に人間より高い知性を持ってはならない"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "アシモフの三原則は優先順位付きで（1）人間への危害禁止（2）命令への服従（1に違反しない限り）（3）自己保護（1・2に違反しない限り）の順。なお「第0法則」として後に「ロボットは人類全体に危害を加えてはならない」が追加された。",
+    "syllabus_ref": "法律・倫理 / AI倫理 / アシモフの三原則",
+    "basis_summary": "三原則第1位：人間への危害禁止が最優先",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-014",
+    "category": "law-ethics",
+    "format": "truefalse",
+    "text": "公平性監査（Fairness Audit）において、デモグラフィックパリティ（Demographic Parity）は保護属性グループ間で陽性予測率が等しくなることを要求する。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "デモグラフィックパリティ（統計的パリティ）はP(Ŷ=1|A=0)=P(Ŷ=1|A=1)を要求する公平性指標。保護属性Aに関わらず陽性予測率が等しいことを求める。ただし実際の陽性率がグループ間で異なる場合、精度の公平性と相反することがある。",
+    "syllabus_ref": "法律・倫理 / AI公平性 / デモグラフィックパリティ",
+    "basis_summary": "デモグラフィックパリティ：グループ間の陽性予測率均等化",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-015",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "AI開発組織における「アカウンタビリティ（Accountability）」の要件として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "AIシステムが与えた影響に対して責任の所在を明確にし、説明と是正ができる体制を持つこと"
+      },
+      {
+        "id": "b",
+        "text": "AIシステムのソースコードをすべてオープンソースで公開すること"
+      },
+      {
+        "id": "c",
+        "text": "AIの判断にあたって常に人間が介在して最終決定を行うこと"
+      },
+      {
+        "id": "d",
+        "text": "AIシステムを開発した全エンジニアの名前を公表すること"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "アカウンタビリティは、AIシステムが引き起こした問題（差別・誤判定・損害など）について責任主体が明確で、被影響者への説明と問題の是正（ハームリダクション）ができる体制を指す。EU AI倫理ガイドラインやOECD原則でも重要原則の一つとして位置づけられている。",
+    "syllabus_ref": "法律・倫理 / AI倫理 / アカウンタビリティ",
+    "basis_summary": "アカウンタビリティ：責任の所在明確化と是正できる体制",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-016",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "AIシステムの透明性（Transparency）を確保する手段として最も直接的に関連するものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "モデルカード（Model Card）の公開により訓練データ・性能・制限事項を文書化する"
+      },
+      {
+        "id": "b",
+        "text": "AIシステムの処理速度を公開する"
+      },
+      {
+        "id": "c",
+        "text": "AIの使用料金を低く設定して誰でもアクセスできるようにする"
+      },
+      {
+        "id": "d",
+        "text": "AIシステムの特許を公開することで内部構造を明示する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "モデルカードはGoogleが提案したAIモデルの文書化フレームワークで、モデルの目的・訓練データ・評価結果・限界・公平性への考慮などを記載する。これによりステークホルダーがモデルの特性を理解できる透明性が確保される。",
+    "syllabus_ref": "法律・倫理 / AI透明性 / モデルカード",
+    "basis_summary": "モデルカード：AI性能・限界・偏りを文書化した透明性確保手段",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-017",
+    "category": "law-ethics",
+    "format": "truefalse",
+    "text": "AIが生成したコンテンツ（テキスト・画像・音楽）の著作権の帰属は、現時点では日本を含む多くの国で明確に法律で規定されているわけではなく、法整備の途上にある。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "AI生成コンテンツの著作権帰属（生成AIに著作権は認められるか、ユーザーか開発者かなど）は多くの国で法的に未確定の領域。日本・米国・EU等で議論が進んでいるが、判例や法律は発展途上。2024〜2025年に各国で指針が示されつつある。",
+    "syllabus_ref": "法律・倫理 / AI生成コンテンツ / 著作権",
+    "basis_summary": "AI生成コンテンツの著作権帰属は各国で法整備途上",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-018",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "「説明を受ける権利（Right to Explanation）」がGDPRで関連付けられる文脈として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "データ主体に重大な影響を与える完全に自動化された決定（例：ローン審査）について、その論理・重要性・影響を説明する義務"
+      },
+      {
+        "id": "b",
+        "text": "企業がAIを導入する際に従業員へ仕組みを説明する労働法上の義務"
+      },
+      {
+        "id": "c",
+        "text": "ユーザーがAIの内部コードとモデルパラメータにアクセスできる権利"
+      },
+      {
+        "id": "d",
+        "text": "政府機関がAIシステムの予算と調達先を国民に公開する義務"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "GDPRのArticle 22は完全自動化された意思決定（採用・ローン・保険など）でデータ主体に重大な影響を与える場合、その論理・意義・予想される影響の説明を要求している。これが「AIの説明を受ける権利」の法的根拠の一つとされる。",
+    "syllabus_ref": "法律・倫理 / GDPR / 説明を受ける権利",
+    "basis_summary": "GDPR Article 22：自動化決定の論理・影響の説明義務",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-019",
+    "category": "law-ethics",
+    "format": "single",
+    "text": "AIの倫理原則における「人間の監督（Human Oversight）」の重要性が特に強調される場面はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "医療診断・司法判断・採用選考など人の生活に重大な影響を与える高リスクな意思決定"
+      },
+      {
+        "id": "b",
+        "text": "スパムメールのフィルタリングや天気予報の自動配信"
+      },
+      {
+        "id": "c",
+        "text": "ゲームプレイのNPCの行動制御"
+      },
+      {
+        "id": "d",
+        "text": "データセンターの温度管理の最適化"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "人間の監督（Human-in-the-loop / Human-on-the-loop）はAIが誤った場合の損害が大きい高リスク用途で特に重要。医療・法律・採用・信用スコアリングなど「人の人生に重大な影響を与える意思決定」ではAIだけに委ねず人間による確認・是正が求められる。",
+    "syllabus_ref": "法律・倫理 / AI倫理 / 人間の監督",
+    "basis_summary": "高リスク意思決定でこそ人間の監督が倫理的に必須",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-le-020",
+    "category": "law-ethics",
+    "format": "truefalse",
+    "text": "連合学習（Federated Learning）はデバイス上でローカルにモデルを学習し、生データではなく勾配やモデル更新のみを集約するため、プライバシー保護の観点から有望な手法の一つとされる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "連合学習（Federated Learning）は各デバイスがローカルデータで学習した勾配/更新値のみをサーバーに送り集約する分散学習手法。生データを中央サーバーに送らないためプライバシーリスクを低減できる。ただし勾配からの個人データ推定攻撃（Gradient Inversion）への対策も必要。",
+    "syllabus_ref": "法律・倫理 / プライバシー技術 / 連合学習",
+    "basis_summary": "連合学習：生データ非送信でプライバシー保護と学習を両立",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-001",
+    "category": "math-stats",
+    "format": "single",
+    "text": "ある病気の有病率が1%、検査の感度（真陽性率）が90%、特異度（真陰性率）が95%のとき、検査陽性の人が実際に病気である確率（陽性的中率）はおよそいくつか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "約15.4%"
+      },
+      {
+        "id": "b",
+        "text": "約50.0%"
+      },
+      {
+        "id": "c",
+        "text": "約90.0%"
+      },
+      {
+        "id": "d",
+        "text": "約1.0%"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "ベイズの定理で計算する。P(D)=0.01, P(+|D)=0.90, P(+|¬D)=0.05。P(+)=0.01×0.90+0.99×0.05=0.009+0.0495=0.0585。P(D|+)=0.009/0.0585≈0.154（約15.4%）。有病率が低い場合、感度・特異度が高くても陽性的中率は思ったより低い。",
+    "syllabus_ref": "数学・統計 / ベイズ定理",
+    "basis_summary": "ベイズ：有病率1%・感度90%・特異度95%→陽性的中率約15.4%",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-002",
+    "category": "math-stats",
+    "format": "truefalse",
+    "text": "正規分布において、平均から±2標準偏差の範囲に全データの約95.4%が含まれる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "正規分布の経験則（68-95-99.7ルール）：μ±1σに約68.3%、μ±2σに約95.4%、μ±3σに約99.7%のデータが含まれる。95.4%（約95%）という数値は機械学習での信頼区間や外れ値検出に広く使われる。",
+    "syllabus_ref": "数学・統計 / 正規分布 / 経験則",
+    "basis_summary": "正規分布μ±2σに約95.4%が含まれる（68-95-99.7ルール）",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-003",
+    "category": "math-stats",
+    "format": "single",
+    "text": "確率変数XがK個のクラスの離散分布を持つとき、シャノンのエントロピーHの式として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "H = -Σ p_k log p_k"
+      },
+      {
+        "id": "b",
+        "text": "H = Σ p_k log p_k"
+      },
+      {
+        "id": "c",
+        "text": "H = Σ p_k²"
+      },
+      {
+        "id": "d",
+        "text": "H = -Σ log p_k"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "シャノンエントロピーH=-Σp_k log p_kは分布の不確実性（情報量）を表す。全クラスが等確率のとき最大、1クラスのみ確率1のとき0（確定状態）となる。決定木の分割基準や情報理論の基礎として広く使われる。",
+    "syllabus_ref": "数学・統計 / 情報理論 / シャノンエントロピー",
+    "basis_summary": "エントロピーH=-Σp_k log p_kで不確実性を定量化",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-004",
+    "category": "math-stats",
+    "format": "single",
+    "text": "KLダイバージェンス（カルバック・ライブラー情報量）D_KL(P||Q)の説明として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "分布Pと分布Qの非対称な差異を測る量で、D_KL(P||Q)≠D_KL(Q||P)が一般に成り立つ"
+      },
+      {
+        "id": "b",
+        "text": "2つの分布間の対称な距離であり、三角不等式を満たす"
+      },
+      {
+        "id": "c",
+        "text": "2つの分布のユークリッド距離と等価である"
+      },
+      {
+        "id": "d",
+        "text": "常に0以上1以下の値を取り、同一分布で1になる"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "KLダイバージェンスD_KL(P||Q)=Σp_i log(p_i/q_i)は非対称でD_KL(P||Q)≠D_KL(Q||P)が一般に成り立ち、距離の公理を満たさない。常に0以上（同一分布でのみ0）。VAEの損失関数・情報理論・変分推論で広く使われる。",
+    "syllabus_ref": "数学・統計 / 情報理論 / KLダイバージェンス",
+    "basis_summary": "KLダイバージェンスは非対称な分布間の差異の尺度",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-005",
+    "category": "math-stats",
+    "format": "single",
+    "text": "最尤推定（MLE）の説明として最も適切なものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "観測データが得られる尤度を最大化するパラメータを推定する方法"
+      },
+      {
+        "id": "b",
+        "text": "パラメータの事前分布と尤度を組み合わせて事後分布を求める方法"
+      },
+      {
+        "id": "c",
+        "text": "モデルの予測誤差の平均を最小化するパラメータを求める方法"
+      },
+      {
+        "id": "d",
+        "text": "全パラメータを均等に重み付けしてアンサンブルを行う方法"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "最尤推定は観測データ{x_1,...,x_n}のもとで尤度L(θ)=Π p(x_i|θ)を最大化するθを推定する。正規分布のMLE → 平均は標本平均、分散は標本分散になるなど多くのモデルで直感的な解が得られる。選択肢bはMAP推定やベイズ推定。",
+    "syllabus_ref": "数学・統計 / 推定理論 / 最尤推定",
+    "basis_summary": "MLE：尤度L(θ)=Πp(x_i|θ)を最大化するパラメータ推定",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-006",
+    "category": "math-stats",
+    "format": "single",
+    "text": "2×2行列 [[3, 1], [2, 4]] の行列式（det）の値はいくつか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "10"
+      },
+      {
+        "id": "b",
+        "text": "14"
+      },
+      {
+        "id": "c",
+        "text": "5"
+      },
+      {
+        "id": "d",
+        "text": "−10"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "2×2行列[[a,b],[c,d]]の行列式はad-bc。[[3,1],[2,4]]の場合、3×4 - 1×2 = 12 - 2 = 10。行列式は線形変換による体積スケールを表し、0のとき行列は逆行列を持たない。",
+    "syllabus_ref": "数学・統計 / 線形代数 / 行列式",
+    "basis_summary": "det([[3,1],[2,4]])=3×4-1×2=10",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-007",
+    "category": "math-stats",
+    "format": "single",
+    "text": "合成関数 f(g(x)) の導関数を求める際に使う微分のルールはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "連鎖律（Chain Rule）：(f∘g)'(x) = f'(g(x)) × g'(x)"
+      },
+      {
+        "id": "b",
+        "text": "積の法則（Product Rule）：(fg)'(x) = f'(x)g(x) + f(x)g'(x)"
+      },
+      {
+        "id": "c",
+        "text": "商の法則（Quotient Rule）：(f/g)'(x) = (f'g - fg')/g²"
+      },
+      {
+        "id": "d",
+        "text": "ロピタルの定理：不定形の極限を求めるルール"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "合成関数f(g(x))の微分には連鎖律を使う：d/dx[f(g(x))] = f'(g(x)) × g'(x)。誤差逆伝播法（バックプロパゲーション）はまさにこの連鎖律を再帰的に適用することで各層の勾配を計算する。",
+    "syllabus_ref": "数学・統計 / 微積分 / 連鎖律",
+    "basis_summary": "合成関数の微分：連鎖律(f∘g)'=f'(g(x))×g'(x)",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-008",
+    "category": "math-stats",
+    "format": "single",
+    "text": "二値分類の交差エントロピー損失の式として正しいものはどれか。ここでyは正解ラベル（0または1）、pはモデルが1と予測する確率とする。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "L = -[y log(p) + (1-y) log(1-p)]"
+      },
+      {
+        "id": "b",
+        "text": "L = (y - p)²"
+      },
+      {
+        "id": "c",
+        "text": "L = -Σ y_k log(p_k)"
+      },
+      {
+        "id": "d",
+        "text": "L = |y - p|"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "バイナリ交差エントロピーは L = -[y log(p) + (1-y) log(1-p)]。y=1のとき-log(p)、y=0のとき-log(1-p)のみが有効になる。pが正解ラベルから離れるほど損失が大きくなる対数損失。cは多クラス交差エントロピー、bはMSE。",
+    "syllabus_ref": "数学・統計 / 損失関数 / 二値交差エントロピー",
+    "basis_summary": "バイナリCE=-[y log(p)+(1-y)log(1-p)]",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-009",
+    "category": "math-stats",
+    "format": "single",
+    "text": "確率的勾配降下法（SGD）の更新式として正しいものはどれか。ここでθはパラメータ、ηは学習率、∇L_iはi番目のサンプルに対する損失勾配とする。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "θ ← θ - η × ∇L_i"
+      },
+      {
+        "id": "b",
+        "text": "θ ← θ + η × ∇L_i"
+      },
+      {
+        "id": "c",
+        "text": "θ ← θ × (1 - η) + ∇L_i"
+      },
+      {
+        "id": "d",
+        "text": "θ ← θ / (η × ∇L_i)"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "SGDの更新式はθ←θ-η×∇Lで、損失の勾配の逆方向にパラメータを移動させる（勾配降下）。学習率ηが大きすぎると発散、小さすぎると収束が遅い。bは損失を増大させる更新（誤り）。",
+    "syllabus_ref": "数学・統計 / 最適化 / SGD",
+    "basis_summary": "SGD更新式：θ←θ-η×∇L（勾配の逆方向に更新）",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-010",
+    "category": "math-stats",
+    "format": "truefalse",
+    "text": "モンテカルロ法を用いて正方形内にランダム点を打ち、単位円内に落ちた点の割合からπを推定できる。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "[-1,1]×[-1,1]の正方形に一様乱数で点を打ち、x²+y²≤1の点の割合Rを計算するとπ≈4Rで推定できる。点の数nを増やすと誤差は約1/√nで減少する。モンテカルロ積分の最も有名な例題。",
+    "syllabus_ref": "数学・統計 / 確率 / モンテカルロ法",
+    "basis_summary": "モンテカルロπ推定：単位円内の落点割合×4≈π",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-011",
+    "category": "math-stats",
+    "format": "single",
+    "text": "中心極限定理（CLT）の主な内容として正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "独立同分布の確率変数の和（または平均）は、元の分布にかかわらずnが大きくなると正規分布に近づく"
+      },
+      {
+        "id": "b",
+        "text": "どんな分布も標本数を増やすと一様分布に収束する"
+      },
+      {
+        "id": "c",
+        "text": "大数の法則により標本平均は必ず母集団平均と一致する"
+      },
+      {
+        "id": "d",
+        "text": "分散が有限な分布は必ず正規分布である"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "CLTは「独立同分布のn個の確率変数の和/平均はnが大きいとき正規分布N(μ, σ²/n)に近づく」という定理。元の分布が二項・指数・均一分布などであっても成立し、統計的検定・信頼区間・アンサンブル学習の理論的基盤となる。",
+    "syllabus_ref": "数学・統計 / 確率論 / 中心極限定理",
+    "basis_summary": "CLT：n増加で標本平均の分布が正規分布に収束",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-012",
+    "category": "math-stats",
+    "format": "single",
+    "text": "特異値分解（SVD）においてA=UΣV^Tのとき、Σ行列に含まれる値はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "対角成分に非負の実数（特異値）が降順に並んだ対角行列"
+      },
+      {
+        "id": "b",
+        "text": "行列Aの固有値が対角成分に並んだ対角行列"
+      },
+      {
+        "id": "c",
+        "text": "行列Aの逆行列"
+      },
+      {
+        "id": "d",
+        "text": "正規化された左特異ベクトルからなる直交行列"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "SVD A=UΣV^TにおいてΣはσ_1≥σ_2≥...≥0の非負実数（特異値）が対角に並んだ行列。Uは左特異ベクトル、Vは右特異ベクトルの直交行列。PCA・低ランク近似・推薦システムなどに広く使われる。",
+    "syllabus_ref": "数学・統計 / 線形代数 / 特異値分解",
+    "basis_summary": "SVDのΣ：非負特異値が降順に並ぶ対角行列",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-013",
+    "category": "math-stats",
+    "format": "single",
+    "text": "条件付き確率P(A|B)の定義式として正しいものはどれか。ただしP(B)>0とする。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "P(A|B) = P(A∩B) / P(B)"
+      },
+      {
+        "id": "b",
+        "text": "P(A|B) = P(A) × P(B)"
+      },
+      {
+        "id": "c",
+        "text": "P(A|B) = P(B|A) + P(A)"
+      },
+      {
+        "id": "d",
+        "text": "P(A|B) = P(A) / P(B)"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "条件付き確率の定義はP(A|B)=P(A∩B)/P(B)（P(B)>0）。「Bが起きたという条件のもとでAが起きる確率」を表す。ベイズの定理P(A|B)=P(B|A)P(A)/P(B)もこの定義から導かれる。",
+    "syllabus_ref": "数学・統計 / 確率論 / 条件付き確率",
+    "basis_summary": "条件付き確率P(A|B)=P(A∩B)/P(B)（P(B)>0）",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-014",
+    "category": "math-stats",
+    "format": "truefalse",
+    "text": "マルコフ性とは「未来の状態が現在の状態にのみ依存し、過去の状態の系列には依存しない」という性質である。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "マルコフ性（Markov Property）はP(X_{t+1}|X_t, X_{t-1}, ..., X_1)=P(X_{t+1}|X_t)で表される「未来は現在のみに依存し過去の履歴は関係ない」という性質。マルコフ連鎖・強化学習のMDP・HMMなどの基礎。",
+    "syllabus_ref": "数学・統計 / 確率過程 / マルコフ性",
+    "basis_summary": "マルコフ性：未来は現在の状態のみに依存、過去に依存しない",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-015",
+    "category": "math-stats",
+    "format": "single",
+    "text": "平均二乗誤差（MSE）と平均絶対誤差（MAE）の違いとして正しい説明はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "MSEは外れ値に敏感で大きな誤差を強調し、MAEは外れ値に対してより頑健である"
+      },
+      {
+        "id": "b",
+        "text": "MAEは外れ値に敏感で、MSEは外れ値に対してより頑健である"
+      },
+      {
+        "id": "c",
+        "text": "MSEとMAEは同じ尺度であり、データが正規分布の場合に限り一致する"
+      },
+      {
+        "id": "d",
+        "text": "MSEは離散データのみに使用でき、MAEは連続データのみに使用できる"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "MSE=(1/n)Σ(y-ŷ)²は誤差を二乗するため大きな誤差を強調し外れ値の影響を受けやすい。MAE=(1/n)Σ|y-ŷ|は誤差を1乗のため外れ値に頑健。ただしMAEはゼロ点で微分不可能なため最適化がやや複雑。",
+    "syllabus_ref": "数学・統計 / 損失関数 / MSE vs MAE",
+    "basis_summary": "MSEは外れ値に敏感、MAEは頑健（外れ値の影響が小）",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-016",
+    "category": "math-stats",
+    "format": "single",
+    "text": "相互情報量（Mutual Information）I(X;Y)が測定するものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "一方の変数を知ることで他方について得られる情報量（両変数の依存性の強さ）"
+      },
+      {
+        "id": "b",
+        "text": "2つの変数の共分散を標準偏差で正規化した値"
+      },
+      {
+        "id": "c",
+        "text": "変数Xのエントロピーから変数Yのエントロピーを引いた差"
+      },
+      {
+        "id": "d",
+        "text": "2変数の同時分布と周辺分布の積の差"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "相互情報量I(X;Y)=H(X)-H(X|Y)=Σ p(x,y)log(p(x,y)/(p(x)p(y)))は一方を知ることで他方の不確実性がどれだけ減るかを測る。独立のとき0、完全依存で小さい方のエントロピーに等しい。特徴選択・情報理論で重要。",
+    "syllabus_ref": "数学・統計 / 情報理論 / 相互情報量",
+    "basis_summary": "相互情報量：一方を知ることで他方の不確実性が減少する量",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-017",
+    "category": "math-stats",
+    "format": "truefalse",
+    "text": "実対称行列のすべての固有値は実数である。",
+    "choices": [
+      {
+        "id": "true",
+        "text": "正しい"
+      },
+      {
+        "id": "false",
+        "text": "誤り"
+      }
+    ],
+    "correct_choice_id": "true",
+    "explanation": "実対称行列（A=A^T）はスペクトル定理により実数の固有値を持ち、さらに固有ベクトルは互いに直交する。共分散行列・カーネル行列などはこの性質を持ち、PCA・カーネル法の理論的基礎となる。",
+    "syllabus_ref": "数学・統計 / 線形代数 / 固有値",
+    "basis_summary": "実対称行列の固有値はすべて実数（スペクトル定理）",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-018",
+    "category": "math-stats",
+    "format": "single",
+    "text": "勾配降下法において学習率（Learning Rate）が大きすぎる場合に起こりやすい問題はどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "損失が振動または発散して収束しない"
+      },
+      {
+        "id": "b",
+        "text": "学習が必ず局所最適に陥り大域最適を見つけられない"
+      },
+      {
+        "id": "c",
+        "text": "勾配が消失してパラメータが更新されなくなる"
+      },
+      {
+        "id": "d",
+        "text": "モデルが過学習して汎化性能が低下する"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "学習率が大きすぎると各更新ステップが大きすぎて最適解を飛び越え、損失が振動したり発散する。逆に小さすぎると収束が非常に遅くなる。適切な学習率の選択（またはAdamなどの適応的手法）が安定した学習に重要。",
+    "syllabus_ref": "数学・統計 / 最適化 / 学習率",
+    "basis_summary": "学習率大：損失の振動・発散リスク",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-019",
+    "category": "math-stats",
+    "format": "single",
+    "text": "標準正規分布において、P(Z>1.96)の値としてほぼ正しいものはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "約0.025"
+      },
+      {
+        "id": "b",
+        "text": "約0.05"
+      },
+      {
+        "id": "c",
+        "text": "約0.16"
+      },
+      {
+        "id": "d",
+        "text": "約0.975"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "標準正規分布でZ=1.96は95%信頼区間の上限点（両側）。P(Z>1.96)≈0.025、P(Z<-1.96)≈0.025、合計P(|Z|>1.96)≈0.05（有意水準5%）。仮説検定・信頼区間構成の基本数値。",
+    "syllabus_ref": "数学・統計 / 正規分布 / 信頼区間",
+    "basis_summary": "P(Z>1.96)≈0.025、95%信頼区間の上側境界",
+    "verification_status": "cross_checked"
+  },
+  {
+    "id": "q-ms-020",
+    "category": "math-stats",
+    "format": "single",
+    "text": "機械学習の損失関数としてMAE（平均絶対誤差）とMSE（平均二乗誤差）を比較したとき、外れ値が多いデータセットにおいてより頑健な指標として推奨されるのはどれか。",
+    "choices": [
+      {
+        "id": "a",
+        "text": "MAE（平均絶対誤差）"
+      },
+      {
+        "id": "b",
+        "text": "MSE（平均二乗誤差）"
+      },
+      {
+        "id": "c",
+        "text": "どちらも同様に外れ値の影響を受ける"
+      },
+      {
+        "id": "d",
+        "text": "外れ値の多いデータではどちらも使用できない"
+      }
+    ],
+    "correct_choice_id": "a",
+    "explanation": "MSEは誤差を二乗するため外れ値の大きな誤差が二乗されて損失に大きく影響する（外れ値に敏感）。MAEは絶対値なので外れ値の影響が二乗ほど増幅されず外れ値に頑健。外れ値を許容したい場合はMAE、外れ値を強く罰したい場合はMSEを選択する。",
+    "syllabus_ref": "数学・統計 / 損失関数 / 外れ値への頑健性",
+    "basis_summary": "外れ値多いデータ：MAEの方がMSEより頑健",
+    "verification_status": "cross_checked"
+  }
+]

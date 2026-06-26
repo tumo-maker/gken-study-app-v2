@@ -1,0 +1,125 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.resultCorrect {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-correct);
+  background-color: var(--color-correct-bg);
+  border: 1px solid var(--color-correct-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+}
+
+.resultIncorrect {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-incorrect);
+  background-color: var(--color-incorrect-bg);
+  border: 1px solid var(--color-incorrect-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+}
+
+.choiceList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: 0;
+}
+
+.choiceItem {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  line-height: var(--line-height-base);
+}
+
+.correctChoice {
+  background-color: var(--color-correct-bg);
+  border-color: var(--color-correct-border);
+  font-weight: var(--font-weight-medium);
+}
+
+.incorrectSelected {
+  background-color: var(--color-incorrect-bg);
+  border-color: var(--color-incorrect-border);
+}
+
+.correctMark {
+  color: var(--color-correct);
+  font-weight: var(--font-weight-bold);
+  flex-shrink: 0;
+}
+
+.incorrectMark {
+  color: var(--color-incorrect);
+  font-weight: var(--font-weight-bold);
+  flex-shrink: 0;
+}
+
+.explanation {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.explanationText {
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+}
+
+.basisSummary {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.syllabusRef {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.flagButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: transparent;
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  color: var(--color-text-secondary);
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.flagButton:hover {
+  background-color: var(--color-bg);
+  border-color: var(--color-border-strong);
+}
+
+.flagActive {
+  color: var(--color-flagged);
+  border-color: var(--color-flagged);
+  background-color: var(--color-flagged-bg);
+}

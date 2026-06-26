@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.playwright-mcp/
+tests/e2e/screenshots/
+playwright-report/
+test-results/
+.cost_snapshot.json
+tmp-*.json

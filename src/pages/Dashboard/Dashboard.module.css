@@ -1,0 +1,125 @@
+.container {
+  padding: var(--space-6) var(--space-4);
+  max-width: var(--max-width-content);
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-6);
+}
+
+.emptyMsg {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+}
+
+.summary {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.totalRate {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-2);
+}
+
+.totalRate strong {
+  color: var(--color-primary);
+  font-size: var(--font-size-2xl);
+}
+
+.stat {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+}
+
+.categorySection {
+  margin-bottom: var(--space-6);
+}
+
+.sectionHeading {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-3);
+}
+
+.categoryList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.categoryItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.weakItem {
+  border-color: var(--color-incorrect-border);
+  background: var(--color-incorrect-bg);
+}
+
+.categoryName {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+}
+
+.weakBadge {
+  display: inline-block;
+  padding: var(--space-1) var(--space-2);
+  background: var(--color-incorrect);
+  color: var(--color-text-inverse);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+}
+
+.categoryRate {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+}
+
+.unstudiedItem {
+  opacity: 0.6;
+}
+
+.unstudiedBadge {
+  display: inline-block;
+  padding: var(--space-1) var(--space-2);
+  background: var(--color-border);
+  color: var(--color-text-secondary);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+}
+
+.actionSection {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.reviewSection {
+  margin-top: var(--space-3);
+}
+
+.exportSection {
+  margin-top: var(--space-6);
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}

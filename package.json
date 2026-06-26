@@ -1,0 +1,52 @@
+{
+  "name": "gken-study-app-v2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "G検定学習支援アプリ V2。Vite+React+TypeScript、GitHub Pages 静的ホスティング。",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.build.json && vite build",
+    "preview": "vite preview --base /gken-study-app-v2/",
+    "lint": "eslint src --ext ts,tsx --report-unused-disable-directives",
+    "test": "vitest",
+    "test:ci": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "evidence:test": "node scripts/evidence-record.js test",
+    "evidence:e2e": "node scripts/evidence-record.js e2e",
+    "evidence:review": "node scripts/evidence-record.js review",
+    "evidence:security": "node scripts/evidence-record.js security",
+    "evidence:content": "node scripts/evidence-record.js content",
+    "evidence:gates": "node scripts/evidence-record.js gates",
+    "evidence:cost": "node scripts/evidence-cost.js",
+    "evidence:init": "node scripts/evidence-init.js",
+    "evidence:trace": "node scripts/evidence-trace.js",
+    "req:init": "node scripts/req-init.js",
+    "req:pass": "node scripts/req-pass.js",
+    "validate:harness": "node scripts/validate-harness.cjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.4.6",
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "@vitest/coverage-v8": "^2.0.5",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.35.0",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "jsdom": "^25.0.0",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.0",
+    "vite-plugin-pwa": "^0.20.5",
+    "vitest": "^2.0.5"
+  }
+}
